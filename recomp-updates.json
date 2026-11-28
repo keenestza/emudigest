@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-27T17:19:09Z",
+  "last_checked": "2026-11-28T16:02:05Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -70,10 +70,10 @@
       "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.78"
     },
     "NoRain211/doaxvb-re": {
-      "release_id": 454881772,
-      "latest_version": "v0.8.0",
-      "latest_date": "2026-11-23T01:14:36Z",
-      "latest_url": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.8.0"
+      "release_id": 461393663,
+      "latest_version": "v0.8.1",
+      "latest_date": "2026-11-28T07:54:03Z",
+      "latest_url": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.8.1"
     },
     "tgeorgiadis/quiver-launcher": {
       "latest_version": "v3.5.1-rc.3",
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:NoRain211/doaxvb-re:461393663",
+      "repo": "NoRain211/doaxvb-re",
+      "type": "Release",
+      "date": "2026-11-28T07:54:03Z",
+      "version": "v0.8.1",
+      "summary": "0.8.1 Beta adds display, frame-rate, FSR and DLSS options to the Direct3D 11 renderer, a QUIT entry in the game's main menu and custom soundtracks on macOS and Linux, and fixes several resize and launcher bugs. It replac…",
+      "url": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.8.1"
+    },
     {
       "id": "release:YuutaTsubasa/Free-Riders-Recompiled:460793232",
       "repo": "YuutaTsubasa/Free-Riders-Recompiled",
@@ -978,15 +987,6 @@
       "version": "v0.10.22",
       "summary": "Two contributions by knuckleslee, plus follow-ups.",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.22"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:420400367",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-22T07:04:05Z",
-      "version": "v0.10.21",
-      "summary": "Two follow-up requests from #236, both in the launcher:",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.21"
     }
   ]
 }
