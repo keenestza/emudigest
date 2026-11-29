@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-11-28T14:39:32Z",
+  "last_updated": "2026-11-29T23:25:40Z",
   "feed": [
+    {
+      "emulator_id": "gearcoleco",
+      "version": "1.8.2",
+      "date": "2026-11-29T23:25:31Z",
+      "message": "- \ud83d\udce6 Nintendo Switch 2 libretro core"
+    },
+    {
+      "emulator_id": "azahar",
+      "version": "2127.1",
+      "date": "2026-11-29T23:25:19Z",
+      "message": "Azahar 2127.1 is a minor release for the 2127 branch which primarily focuses on addressing performan..."
+    },
     {
       "emulator_id": "geargrafx",
       "version": "1.8.10",
@@ -288,18 +300,6 @@
       "version": "KytyPS5-2026-11-10-7d4e0d9",
       "date": "2026-11-10T22:36:49Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-10-782a85c...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "nexo2",
-      "version": "windows",
-      "date": "2026-11-10T13:52:12Z",
-      "message": "New tag release created."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-130",
-      "date": "2026-11-10T13:52:11Z",
-      "message": "\u26a0\ufe0f Delete your old pipeline cache before playing"
     }
   ],
   "emulators": [
@@ -627,8 +627,8 @@
       "name": "Azahar",
       "category": "Nintendo 3DS",
       "description": "Actively maintained Nintendo 3DS emulator combining the Lime3DS and PabloMK7 Citra projects.",
-      "latest_version": "2127.0.1",
-      "release_date": "2026-11-24",
+      "latest_version": "2127.1",
+      "release_date": "2026-11-29",
       "website": "https://www.azahar-emu.org/",
       "github": "azahar-emu/azahar",
       "download_url": "https://github.com/azahar-emu/azahar/releases",
@@ -1198,8 +1198,8 @@
       "name": "Gearcoleco",
       "category": "ColecoVision",
       "description": "ColecoVision emulator with debugger and cross-platform builds.",
-      "latest_version": "1.8.1",
-      "release_date": "2026-11-20",
+      "latest_version": "1.8.2",
+      "release_date": "2026-11-29",
       "website": "https://github.com/drhelius/Gearcoleco",
       "github": "drhelius/Gearcoleco",
       "download_url": "https://github.com/drhelius/Gearcoleco/releases",
