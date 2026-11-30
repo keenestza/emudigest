@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-29T16:04:48Z",
+  "last_checked": "2026-11-30T20:01:55Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 460295358,
-      "latest_version": "build-405",
-      "latest_date": "2026-11-27T07:46:39Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-405"
+      "release_id": 463247208,
+      "latest_version": "build-410",
+      "latest_date": "2026-11-30T11:01:34Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-410"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 437925153,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:463247208",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-11-30T11:01:34Z",
+      "version": "build-410",
+      "summary": "Merge pull request #791 from Bob-Dude/windows-version-info",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-410"
+    },
     {
       "id": "release:NoRain211/doaxvb-re:461393663",
       "repo": "NoRain211/doaxvb-re",
@@ -978,15 +987,6 @@
       "version": "build-256",
       "summary": "4 builds since the last check. See the latest build notes.",
       "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-256"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:420583885",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-22T10:28:34Z",
-      "version": "v0.10.22",
-      "summary": "Two contributions by knuckleslee, plus follow-ups.",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.22"
     }
   ]
 }
