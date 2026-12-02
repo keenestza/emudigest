@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>lichii updated to vbuild-457</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>![Lichii build 457](https://api-nightly.capy.ai/pr-assets/BfYjBZ0F8UKD6MlTu7bsTbZPIYHgTP5OMwyI7IpZvL...</description>
+    <pubDate>2026-12-02T09:36:58Z</pubDate>
+  </item>
+  <item>
+    <title>dosbox-x updated to vdosbox-x-v2026.12.01</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Fixed code bug that only enabled EXEPACK handling for OSFREE builds.</description>
+    <pubDate>2026-12-02T09:36:52Z</pubDate>
+  </item>
+  <item>
     <title>kytyps5 updated to vKytyPS5-2026-11-30-86a5da1</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Show VR support badges for games by @Ekt0re in https://github.com/KytyPS5/KytyPS5/pull/2634</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>web/extension: Don't check last version status when submitting to AMO by @torokati44 in https://gith...</description>
     <pubDate>2026-11-19T23:58:05Z</pubDate>
-  </item>
-  <item>
-    <title>virtualjaguar-libretro updated to v3.13.1</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Virtual Jaguar v3.13.1</description>
-    <pubDate>2026-11-19T23:58:04Z</pubDate>
-  </item>
-  <item>
-    <title>kytyps5 updated to vKytyPS5-2026-11-19-861b07b</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-19-7f145b0...KytyPS5-2026...</description>
-    <pubDate>2026-11-19T23:57:55Z</pubDate>
   </item>
 </channel>
 </rss>

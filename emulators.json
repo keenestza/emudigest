@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-01T07:59:51Z",
+  "last_updated": "2026-12-02T09:36:59Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-457",
+      "date": "2026-12-02T09:36:58Z",
+      "message": "![Lichii build 457](https://api-nightly.capy.ai/pr-assets/BfYjBZ0F8UKD6MlTu7bsTbZPIYHgTP5OMwyI7IpZvL..."
+    },
+    {
+      "emulator_id": "dosbox-x",
+      "version": "dosbox-x-v2026.12.01",
+      "date": "2026-12-02T09:36:52Z",
+      "message": "- Fixed code bug that only enabled EXEPACK handling for OSFREE builds."
+    },
     {
       "emulator_id": "kytyps5",
       "version": "KytyPS5-2026-11-30-86a5da1",
@@ -288,18 +300,6 @@
       "version": "KytyPS5-2026-11-12-58ca8d1",
       "date": "2026-11-12T22:55:36Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-12-83df9c2...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-12-e35360f",
-      "date": "2026-11-12T14:06:13Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-12-eb3e86d...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-160",
-      "date": "2026-11-11T23:46:26Z",
-      "message": "Changes since build 150"
     }
   ],
   "emulators": [
@@ -1232,8 +1232,8 @@
       "name": "DOSBox-X",
       "category": "PC / DOS",
       "description": "DOSBox fork aimed at accurate emulation of the PC hardware and Windows 9x.",
-      "latest_version": "dosbox-x-v2026.10.01",
-      "release_date": "2026-10-02",
+      "latest_version": "dosbox-x-v2026.12.01",
+      "release_date": "2026-12-01",
       "website": "https://dosbox-x.com/",
       "github": "joncampbell123/dosbox-x",
       "download_url": "https://github.com/joncampbell123/dosbox-x/releases",
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-410",
-      "release_date": "2026-11-25",
+      "latest_version": "build-457",
+      "release_date": "2026-12-01",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
