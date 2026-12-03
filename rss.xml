@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>eglantine updated to vdaily-20261202</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Automatic daily build of nx2-experimental at 5ee1d0c.</description>
+    <pubDate>2026-12-03T13:59:34Z</pubDate>
+  </item>
+  <item>
     <title>lichii updated to vbuild-457</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>![Lichii build 457](https://api-nightly.capy.ai/pr-assets/BfYjBZ0F8UKD6MlTu7bsTbZPIYHgTP5OMwyI7IpZvL...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>network: accept SOONESBCAST on Windows (BO2 local lobby, 1752) by @HarrySpruce in https://github.com...</description>
     <pubDate>2026-11-20T05:27:04Z</pubDate>
-  </item>
-  <item>
-    <title>ruffle updated to v0.8.0</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>web/extension: Don't check last version status when submitting to AMO by @torokati44 in https://gith...</description>
-    <pubDate>2026-11-19T23:58:05Z</pubDate>
   </item>
 </channel>
 </rss>
