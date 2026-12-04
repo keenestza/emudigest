@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>kytyps5 updated to vKytyPS5-2026-12-04-d3e3251</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-30-86a5da1...KytyPS5-2026...</description>
+    <pubDate>2026-12-04T09:20:31Z</pubDate>
+  </item>
+  <item>
     <title>eglantine updated to vdaily-20261202</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Automatic daily build of nx2-experimental at 5ee1d0c.</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-20-a1fc5ae...KytyPS5-2026...</description>
     <pubDate>2026-11-20T23:26:45Z</pubDate>
-  </item>
-  <item>
-    <title>kytyps5 updated to vKytyPS5-2026-11-20-a1fc5ae</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>network: accept SOONESBCAST on Windows (BO2 local lobby, 1752) by @HarrySpruce in https://github.com...</description>
-    <pubDate>2026-11-20T05:27:04Z</pubDate>
   </item>
 </channel>
 </rss>

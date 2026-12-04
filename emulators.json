@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-03T13:59:36Z",
+  "last_updated": "2026-12-04T09:20:46Z",
   "feed": [
+    {
+      "emulator_id": "kytyps5",
+      "version": "KytyPS5-2026-12-04-d3e3251",
+      "date": "2026-12-04T09:20:31Z",
+      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-30-86a5da1...KytyPS5-2026..."
+    },
     {
       "emulator_id": "eglantine",
       "version": "daily-20261202",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-14-3e226bf",
       "date": "2026-11-14T12:36:53Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-14-11d834d...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-177",
-      "date": "2026-11-13T22:57:49Z",
-      "message": "Changes since build 160"
     }
   ],
   "emulators": [
@@ -780,8 +780,8 @@
       "name": "KytyPS5",
       "category": "PlayStation 5",
       "description": "Early-stage PS5 emulator based on Kyty; boots some games, with limited compatibility.",
-      "latest_version": "KytyPS5-2026-11-30-86a5da1",
-      "release_date": "2026-11-30",
+      "latest_version": "KytyPS5-2026-12-04-d3e3251",
+      "release_date": "2026-12-04",
       "website": "https://kytyps5.github.io/",
       "github": "KytyPS5/KytyPS5",
       "download_url": "https://github.com/KytyPS5/KytyPS5/releases",
