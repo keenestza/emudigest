@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-05T04:56:29Z",
+  "last_updated": "2026-12-05T23:32:48Z",
   "feed": [
+    {
+      "emulator_id": "xemu",
+      "version": "0.8.140",
+      "date": "2026-12-05T23:32:20Z",
+      "message": "3213 - nv2a: Round rcc/rcp towards zero to match HW (@abaire)"
+    },
     {
       "emulator_id": "casso",
       "version": "1.33.0",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-15-f9dd415",
       "date": "2026-11-15T13:02:50Z",
       "message": "Changes the compatability link in README.md to point to the correct page by @GitJitBit in https://gi..."
-    },
-    {
-      "emulator_id": "eglantine",
-      "version": "0.1.0-rc4",
-      "date": "2026-11-15T03:29:14Z",
-      "message": "> Release candidate of 0.1.0. Please test it and report problems before the final release."
     }
   ],
   "emulators": [
@@ -834,8 +834,8 @@
       "name": "xemu",
       "category": "Xbox",
       "description": "An open-source original Xbox emulator.",
-      "latest_version": "0.8.139",
-      "release_date": "2026-10-21",
+      "latest_version": "0.8.140",
+      "release_date": "2026-12-05",
       "website": "https://xemu.app/",
       "github": "xemu-project/xemu",
       "download_url": "https://github.com/xemu-project/xemu/releases",

@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>xemu updated to v0.8.140</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>3213 - nv2a: Round rcc/rcp towards zero to match HW (@abaire)</description>
+    <pubDate>2026-12-05T23:32:20Z</pubDate>
+  </item>
+  <item>
     <title>casso updated to v1.33.0</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- The Apple //c Plus, with its built-in 3.5-inch drive and external drives on</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- 🐛 Bug fixes and improvements</description>
     <pubDate>2026-11-21T04:31:46Z</pubDate>
-  </item>
-  <item>
-    <title>geargrafx updated to v1.8.9</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- 🎨 VCE black and white mode support</description>
-    <pubDate>2026-11-21T04:31:45Z</pubDate>
   </item>
 </channel>
 </rss>
