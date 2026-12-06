@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>casso updated to v1.33.1</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Trackstar disk images (.app), 40 and 80 tracks.</description>
+    <pubDate>2026-12-06T04:35:01Z</pubDate>
+  </item>
+  <item>
     <title>xemu updated to v0.8.140</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>3213 - nv2a: Round rcc/rcp towards zero to match HW (@abaire)</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-21-727ccd1...KytyPS5-2026...</description>
     <pubDate>2026-11-21T13:48:32Z</pubDate>
-  </item>
-  <item>
-    <title>gearcoleco updated to v1.8.1</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- 🐛 Bug fixes and improvements</description>
-    <pubDate>2026-11-21T04:31:46Z</pubDate>
   </item>
 </channel>
 </rss>

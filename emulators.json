@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-05T23:32:48Z",
+  "last_updated": "2026-12-06T04:35:10Z",
   "feed": [
+    {
+      "emulator_id": "casso",
+      "version": "1.33.1",
+      "date": "2026-12-06T04:35:01Z",
+      "message": "- Trackstar disk images (.app), 40 and 80 tracks."
+    },
     {
       "emulator_id": "xemu",
       "version": "0.8.140",
@@ -294,12 +300,6 @@
       "version": "1.8.0",
       "date": "2026-11-15T13:02:54Z",
       "message": "- \u2328\ufe0f Added ADAM built-in keyboard mapper"
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-15-f9dd415",
-      "date": "2026-11-15T13:02:50Z",
-      "message": "Changes the compatability link in README.md to point to the correct page by @GitJitBit in https://gi..."
     }
   ],
   "emulators": [
@@ -1266,8 +1266,8 @@
       "name": "Casso",
       "category": "Apple II",
       "description": "Apple II family emulator with a built-in assembler and disk manager.",
-      "latest_version": "1.33.0",
-      "release_date": "2026-12-05",
+      "latest_version": "1.33.1",
+      "release_date": "2026-12-06",
       "website": "https://github.com/relmer/Casso",
       "github": "relmer/Casso",
       "download_url": "https://github.com/relmer/Casso/releases",
