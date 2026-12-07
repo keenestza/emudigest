@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-06T04:35:10Z",
+  "last_updated": "2026-12-07T17:43:44Z",
   "feed": [
+    {
+      "emulator_id": "virtualjaguar-libretro",
+      "version": "3.14.0",
+      "date": "2026-12-07T17:43:36Z",
+      "message": "Virtual Jaguar v3.14.0"
+    },
     {
       "emulator_id": "casso",
       "version": "1.33.1",
@@ -294,12 +300,6 @@
       "version": "build-228",
       "date": "2026-11-15T13:02:59Z",
       "message": "Changes since build 177"
-    },
-    {
-      "emulator_id": "gearcoleco",
-      "version": "1.8.0",
-      "date": "2026-11-15T13:02:54Z",
-      "message": "- \u2328\ufe0f Added ADAM built-in keyboard mapper"
     }
   ],
   "emulators": [
@@ -1299,8 +1299,8 @@
       "name": "Virtual Jaguar libretro",
       "category": "Atari Jaguar",
       "description": "Atari Jaguar and Jaguar CD emulator core for RetroArch.",
-      "latest_version": "3.13.1",
-      "release_date": "2026-11-19",
+      "latest_version": "3.14.0",
+      "release_date": "2026-12-07",
       "website": "https://github.com/libretro/virtualjaguar-libretro",
       "github": "libretro/virtualjaguar-libretro",
       "download_url": "https://github.com/libretro/virtualjaguar-libretro/releases",
