@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06T16:13:00Z",
+  "last_checked": "2026-12-07T20:37:10Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,16 +28,16 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 465698821,
-      "latest_version": "build-435",
-      "latest_date": "2026-12-02T01:43:39Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-435"
+      "release_id": 471558958,
+      "latest_version": "build-486",
+      "latest_date": "2026-12-06T21:37:54Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-486"
     },
     "florinp93/hells-gate-recomp": {
-      "release_id": 437925153,
-      "latest_version": "v0.8.6-beta-hotfix",
-      "latest_date": "2026-11-08T00:00:17Z",
-      "latest_url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.6-beta-hotfix"
+      "release_id": 472219925,
+      "latest_version": "v0.8.8-beta",
+      "latest_date": "2026-12-07T11:47:03Z",
+      "latest_url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.8-beta"
     },
     "novapowers0/DB-Final-Bout-Recomp": {
       "release_id": 417758359,
@@ -88,6 +88,33 @@
     }
   },
   "updates": [
+    {
+      "id": "release:florinp93/hells-gate-recomp:472219925",
+      "repo": "florinp93/hells-gate-recomp",
+      "type": "Release",
+      "date": "2026-12-07T11:47:03Z",
+      "version": "v0.8.8-beta",
+      "summary": "16:10 screens, a native Linux build, an Android preview and RecompLauncher support.",
+      "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.8-beta"
+    },
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:471558958",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-06T21:37:54Z",
+      "version": "build-486",
+      "summary": "Merge pull request #863 from OpenCommunityEdition/testing",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-486"
+    },
+    {
+      "id": "release:florinp93/hells-gate-recomp:471466927",
+      "repo": "florinp93/hells-gate-recomp",
+      "type": "Release",
+      "date": "2026-12-06T19:20:29Z",
+      "version": "v0.8.7-beta",
+      "summary": "Video settings in the game, plus fixes for the most common crashes.",
+      "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.7-beta"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:465698821",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -960,33 +987,6 @@
       "version": "v0.10.27",
       "summary": "Shorter collision wait (#176). Before each race step the game waits for the collision batch it started the previous frame. Since v0.10.9 it waits on purpose, so the Fly board launches the right way (#153).",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.27"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:421693704",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-23T10:07:44Z",
-      "version": "v0.10.26",
-      "summary": "Leaner game code (#176). The translated game code checks in with the runtime at points where a thread may be paused or handed over. Every jump target had such a check, but only loops need one; a function's entry and ever…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.26"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:421545186",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-23T07:12:41Z",
-      "version": "v0.10.25",
-      "summary": "Tilt to kick (#247). The phone switch from v0.10.24 is now Launcher › Controls › Touch › Tilt to kick (off by default). A quick tip of the phone's top edge away from you is a kick dash (X).",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.25"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:420953233",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-22T16:30:56Z",
-      "version": "v0.10.24",
-      "summary": "Tilt to lean (#247). On Android and iOS, a new switch Launcher › Controls › Touch › Tilt to lean (off by default) moves the left stick up and down as you tip the phone forward and back, measured from how you held it when…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.24"
     }
   ]
 }
