@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-07T17:43:44Z",
+  "last_updated": "2026-12-08T17:20:13Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-596",
+      "date": "2026-12-08T17:20:11Z",
+      "message": "![Lichii build 596 release highlights](https://api-nightly.capy.ai/pr-assets/B62dUYl1xGLlc0vICGxRDLr..."
+    },
+    {
+      "emulator_id": "virtualjaguar-libretro",
+      "version": "3.15.0",
+      "date": "2026-12-08T17:20:05Z",
+      "message": "Virtual Jaguar v3.15.0"
+    },
+    {
+      "emulator_id": "casso",
+      "version": "1.33.2",
+      "date": "2026-12-08T17:20:04Z",
+      "message": "- Walkthroughs: a welcome card and a tour of the window on first launch, and"
+    },
     {
       "emulator_id": "virtualjaguar-libretro",
       "version": "3.14.0",
@@ -282,24 +300,6 @@
       "version": "build-316",
       "date": "2026-11-17T01:12:20Z",
       "message": "Changes since build 228"
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-16-1e87171",
-      "date": "2026-11-17T01:11:56Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-16-d45b086...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "geargrafx",
-      "version": "1.8.8",
-      "date": "2026-11-16T03:29:10Z",
-      "message": "- \ud83c\udfa8 Improved CRT shaders and new video timing uniforms"
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-228",
-      "date": "2026-11-15T13:02:59Z",
-      "message": "Changes since build 177"
     }
   ],
   "emulators": [
@@ -1266,8 +1266,8 @@
       "name": "Casso",
       "category": "Apple II",
       "description": "Apple II family emulator with a built-in assembler and disk manager.",
-      "latest_version": "1.33.1",
-      "release_date": "2026-12-06",
+      "latest_version": "1.33.2",
+      "release_date": "2026-12-08",
       "website": "https://github.com/relmer/Casso",
       "github": "relmer/Casso",
       "download_url": "https://github.com/relmer/Casso/releases",
@@ -1299,8 +1299,8 @@
       "name": "Virtual Jaguar libretro",
       "category": "Atari Jaguar",
       "description": "Atari Jaguar and Jaguar CD emulator core for RetroArch.",
-      "latest_version": "3.14.0",
-      "release_date": "2026-12-07",
+      "latest_version": "3.15.0",
+      "release_date": "2026-12-08",
       "website": "https://github.com/libretro/virtualjaguar-libretro",
       "github": "libretro/virtualjaguar-libretro",
       "download_url": "https://github.com/libretro/virtualjaguar-libretro/releases",
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-457",
-      "release_date": "2026-12-01",
+      "latest_version": "build-596",
+      "release_date": "2026-12-08",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
