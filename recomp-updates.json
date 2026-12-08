@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-07T20:37:10Z",
+  "last_checked": "2026-12-08T19:23:33Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 471558958,
-      "latest_version": "build-486",
-      "latest_date": "2026-12-06T21:37:54Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-486"
+      "release_id": 473016129,
+      "latest_version": "build-500",
+      "latest_date": "2026-12-07T23:19:30Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-500"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:473016129",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-07T23:19:30Z",
+      "version": "build-500",
+      "summary": "Merge pull request #872 from OpenCommunityEdition/testing",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-500"
+    },
     {
       "id": "release:florinp93/hells-gate-recomp:472219925",
       "repo": "florinp93/hells-gate-recomp",
@@ -978,15 +987,6 @@
       "version": "v1.1.6",
       "summary": "Android, as a beta. The same port runs on Android 10 and newer as an app: the recompiled game drawn by RT64 through Vulkan, the same Options pages and the same mods. Its game folder is Internal storage > Snap64, where th…",
       "url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.6"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:422038030",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-23T16:00:50Z",
-      "version": "v0.10.27",
-      "summary": "Shorter collision wait (#176). Before each race step the game waits for the collision batch it started the previous frame. Since v0.10.9 it waits on purpose, so the Fly board launches the right way (#153).",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.27"
     }
   ]
 }
