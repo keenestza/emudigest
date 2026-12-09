@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-08T17:20:13Z",
+  "last_updated": "2026-12-09T19:32:09Z",
   "feed": [
+    {
+      "emulator_id": "ppsspp",
+      "version": "2.0",
+      "date": "2026-12-09T19:31:54Z",
+      "message": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/..."
+    },
     {
       "emulator_id": "lichii",
       "version": "build-596",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-17-faec1f4",
       "date": "2026-11-17T15:00:59Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-17-174ec91...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-316",
-      "date": "2026-11-17T01:12:20Z",
-      "message": "Changes since build 228"
     }
   ],
   "emulators": [
@@ -797,8 +797,8 @@
       "name": "PPSSPP",
       "category": "PSP",
       "description": "Fast and portable PSP emulator running on almost every platform.",
-      "latest_version": "1.20.4",
-      "release_date": "2026-05-16",
+      "latest_version": "2.0",
+      "release_date": "2026-12-09",
       "website": "https://www.ppsspp.org/",
       "github": "hrydgard/ppsspp",
       "download_url": "https://www.ppsspp.org/downloads.html",

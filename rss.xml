@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>ppsspp updated to v2.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/...</description>
+    <pubDate>2026-12-09T19:31:54Z</pubDate>
+  </item>
+  <item>
     <title>lichii updated to vbuild-596</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>![Lichii build 596 release highlights](https://api-nightly.capy.ai/pr-assets/B62dUYl1xGLlc0vICGxRDLr...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-23-bd4a9e7...KytyPS5-2026...</description>
     <pubDate>2026-11-23T16:40:49Z</pubDate>
-  </item>
-  <item>
-    <title>lichii updated to vbuild-386</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Changes since build 366</description>
-    <pubDate>2026-11-22T13:41:44Z</pubDate>
   </item>
 </channel>
 </rss>
