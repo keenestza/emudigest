@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08T19:23:33Z",
+  "last_checked": "2026-12-09T22:11:42Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 473016129,
-      "latest_version": "build-500",
-      "latest_date": "2026-12-07T23:19:30Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-500"
+      "release_id": 475834861,
+      "latest_version": "build-534",
+      "latest_date": "2026-12-09T21:17:00Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-534"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -64,10 +64,10 @@
       "latest_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
     },
     "YuutaTsubasa/Free-Riders-Recompiled": {
-      "release_id": 460793232,
-      "latest_version": "v0.10.78",
-      "latest_date": "2026-11-27T15:44:57Z",
-      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.78"
+      "release_id": 474726355,
+      "latest_version": "v0.10.79",
+      "latest_date": "2026-12-09T05:32:22Z",
+      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.79"
     },
     "NoRain211/doaxvb-re": {
       "release_id": 461393663,
@@ -88,6 +88,24 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:475834861",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-09T21:17:00Z",
+      "version": "build-534",
+      "summary": "Merge pull request #884 from OpenCommunityEdition/testing",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-534"
+    },
+    {
+      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:474726355",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "type": "Release",
+      "date": "2026-12-09T05:32:22Z",
+      "version": "v0.10.79",
+      "summary": "Steadier race camera. Now and then the camera jumped close to your racer for a single frame during a race. It no longer does. This fix costs no speed on phones, even when the game shares a CPU core with other work.",
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.79"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:473016129",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -969,24 +987,6 @@
       "version": "v0.10.29",
       "summary": "Cheaper drawn frames (#176). About a hundred of the course's draws each frame index vertices spread far over their vertex buffer.",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.29"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:422261621",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-23T20:03:45Z",
-      "version": "v0.10.28",
-      "summary": "Achievements (#263). Achievements the game awards are now kept, and the launcher shows them.",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.28"
-    },
-    {
-      "id": "release:JackandBeans/Snap64Recomp:422237501",
-      "repo": "JackandBeans/Snap64Recomp",
-      "type": "Release",
-      "date": "2026-10-23T19:35:15Z",
-      "version": "v1.1.6",
-      "summary": "Android, as a beta. The same port runs on Android 10 and newer as an app: the recompiled game drawn by RT64 through Vulkan, the same Options pages and the same mods. Its game folder is Internal storage > Snap64, where th…",
-      "url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.6"
     }
   ]
 }
