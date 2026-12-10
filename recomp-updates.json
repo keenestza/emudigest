@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-09T22:11:42Z",
+  "last_checked": "2026-12-10T23:51:09Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -73,7 +73,7 @@
       "release_id": 461393663,
       "latest_version": "v0.8.1",
       "latest_date": "2026-11-28T07:54:03Z",
-      "latest_url": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.8.1"
+      "latest_url": "https://github.com/NoRain211/ShizzoX/releases/tag/v0.8.1"
     },
     "tgeorgiadis/quiver-launcher": {
       "latest_version": "v3.5.1-rc.3",
