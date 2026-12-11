@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>lichii updated to vbuild-650</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Metroid Prime 4: Beyond – Nintendo Switch 2 Edition boots past startup, plays its videos, and draw...</description>
+    <pubDate>2026-12-11T22:33:21Z</pubDate>
+  </item>
+  <item>
+    <title>eglantine updated to v1.0.1</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Downloads and updates</description>
+    <pubDate>2026-12-11T22:33:20Z</pubDate>
+  </item>
+  <item>
     <title>fceux updated to v2.8.1</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>The 2.8.1 maintenance release fixes ROM loading and malformed IPS patch handling, improves video-fil...</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-23-7d0c350...KytyPS5-2026...</description>
     <pubDate>2026-11-24T03:32:01Z</pubDate>
-  </item>
-  <item>
-    <title>sharpemu updated to v0.0.8-ember</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Automated SharpEmu v0.0.8-ember build for commit [86aec81](https://github.com/sharpemu/sharpemu/comm...</description>
-    <pubDate>2026-11-24T03:32:00Z</pubDate>
-  </item>
-  <item>
-    <title>azahar updated to v2127.0</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Azahar 2127.0 is arguably the single largest update we have ever published, and is a truly monumenta...</description>
-    <pubDate>2026-11-24T03:31:58Z</pubDate>
   </item>
 </channel>
 </rss>
