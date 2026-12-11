@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>fceux updated to v2.8.1</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>The 2.8.1 maintenance release fixes ROM loading and malformed IPS patch handling, improves video-fil...</description>
+    <pubDate>2026-12-11T04:54:11Z</pubDate>
+  </item>
+  <item>
     <title>ppsspp updated to v2.0</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Azahar 2127.0 is arguably the single largest update we have ever published, and is a truly monumenta...</description>
     <pubDate>2026-11-24T03:31:58Z</pubDate>
-  </item>
-  <item>
-    <title>kytyps5 updated to vKytyPS5-2026-11-23-578f2d4</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-23-bd4a9e7...KytyPS5-2026...</description>
-    <pubDate>2026-11-23T16:40:49Z</pubDate>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-09T19:32:09Z",
+  "last_updated": "2026-12-11T04:54:31Z",
   "feed": [
+    {
+      "emulator_id": "fceux",
+      "version": "2.8.1",
+      "date": "2026-12-11T04:54:11Z",
+      "message": "The 2.8.1 maintenance release fixes ROM loading and malformed IPS patch handling, improves video-fil..."
+    },
     {
       "emulator_id": "ppsspp",
       "version": "2.0",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-17-2638b1b",
       "date": "2026-11-18T00:05:59Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-17-4da95bd...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-17-faec1f4",
-      "date": "2026-11-17T15:00:59Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-17-174ec91...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -343,8 +343,8 @@
       "name": "FCEUX",
       "category": "NES",
       "description": "An open-source NES/Famicom emulator with TAS tools and Lua scripting.",
-      "latest_version": "2.8.0",
-      "release_date": "2026-11-21",
+      "latest_version": "2.8.1",
+      "release_date": "2026-12-11",
       "website": "https://fceux.com/",
       "github": "TASEmulators/fceux",
       "download_url": "https://github.com/TASEmulators/fceux/releases",
