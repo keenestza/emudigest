@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-11T22:33:22Z",
+  "last_updated": "2026-12-12T12:42:39Z",
   "feed": [
+    {
+      "emulator_id": "casso",
+      "version": "1.34.0",
+      "date": "2026-12-12T12:42:32Z",
+      "message": "- Casso-1.34.0.msixbundle: start here. It works on Intel, AMD, and ARM PCs. Open it to install. Wind..."
+    },
     {
       "emulator_id": "lichii",
       "version": "build-650",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-18-a90be8d",
       "date": "2026-11-18T23:39:17Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-18-f6c16fd...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-18-b3295be",
-      "date": "2026-11-18T14:41:34Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-18-b7012cf...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -1266,8 +1266,8 @@
       "name": "Casso",
       "category": "Apple II",
       "description": "Apple II family emulator with a built-in assembler and disk manager.",
-      "latest_version": "1.33.2",
-      "release_date": "2026-12-08",
+      "latest_version": "1.34.0",
+      "release_date": "2026-12-12",
       "website": "https://github.com/relmer/Casso",
       "github": "relmer/Casso",
       "download_url": "https://github.com/relmer/Casso/releases",
