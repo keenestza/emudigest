@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-12T22:58:00Z",
+  "last_checked": "2026-12-13T22:42:03Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 475834861,
-      "latest_version": "build-534",
-      "latest_date": "2026-12-09T21:17:00Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-534"
+      "release_id": 480751658,
+      "latest_version": "build-567",
+      "latest_date": "2026-12-13T19:50:31Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-567"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:480751658",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-13T19:50:31Z",
+      "version": "build-567",
+      "summary": "Network version: 45",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-567"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:475834861",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -978,15 +987,6 @@
       "version": "build-268",
       "summary": "2 builds since the last check. See the latest build notes.",
       "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-268"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:422385947",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-23T23:11:53Z",
-      "version": "v0.10.29",
-      "summary": "Cheaper drawn frames (#176). About a hundred of the course's draws each frame index vertices spread far over their vertex buffer.",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.29"
     }
   ]
 }
