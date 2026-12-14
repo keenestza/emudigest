@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-13T07:07:58Z",
+  "last_updated": "2026-12-14T02:46:25Z",
   "feed": [
+    {
+      "emulator_id": "azahar",
+      "version": "2127.1.1",
+      "date": "2026-12-14T02:46:08Z",
+      "message": "Azahar 2127.1.1 is an unscheduled fix release for the 2127 branch. It addresses an issue with the Di..."
+    },
     {
       "emulator_id": "casso",
       "version": "1.34.1",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-19-5ad27cd",
       "date": "2026-11-19T14:48:24Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-18-a90be8d...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "virtualjaguar-libretro",
-      "version": "3.13.0",
-      "date": "2026-11-19T04:47:09Z",
-      "message": "Virtual Jaguar v3.13.0"
     }
   ],
   "emulators": [
@@ -627,8 +627,8 @@
       "name": "Azahar",
       "category": "Nintendo 3DS",
       "description": "Actively maintained Nintendo 3DS emulator combining the Lime3DS and PabloMK7 Citra projects.",
-      "latest_version": "2127.1",
-      "release_date": "2026-11-29",
+      "latest_version": "2127.1.1",
+      "release_date": "2026-12-14",
       "website": "https://www.azahar-emu.org/",
       "github": "azahar-emu/azahar",
       "download_url": "https://github.com/azahar-emu/azahar/releases",
