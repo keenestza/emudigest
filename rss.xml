@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>xemu updated to v0.8.141</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>3194 - nv2a/vk: Copy shader constants in one memcpy (@ehw)</description>
+    <pubDate>2026-12-16T08:12:00Z</pubDate>
+  </item>
+  <item>
     <title>azahar updated to v2127.1.1</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Azahar 2127.1.1 is an unscheduled fix release for the 2127 branch. It addresses an issue with the Di...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>memory: stop logging clamped buffer ranges by @Nawid3333 in https://github.com/KytyPS5/KytyPS5/pull/...</description>
     <pubDate>2026-11-25T16:18:52Z</pubDate>
-  </item>
-  <item>
-    <title>kytyps5 updated to vKytyPS5-2026-11-25-8b82ca2</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-24-eedc0f7...KytyPS5-2026...</description>
-    <pubDate>2026-11-25T01:41:10Z</pubDate>
   </item>
 </channel>
 </rss>

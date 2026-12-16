@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-14T02:46:25Z",
+  "last_updated": "2026-12-16T08:12:13Z",
   "feed": [
+    {
+      "emulator_id": "xemu",
+      "version": "0.8.141",
+      "date": "2026-12-16T08:12:00Z",
+      "message": "3194 - nv2a/vk: Copy shader constants in one memcpy (@ehw)"
+    },
     {
       "emulator_id": "azahar",
       "version": "2127.1.1",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-19-861b07b",
       "date": "2026-11-19T23:57:55Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-19-7f145b0...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-19-5ad27cd",
-      "date": "2026-11-19T14:48:24Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-18-a90be8d...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -834,8 +834,8 @@
       "name": "xemu",
       "category": "Xbox",
       "description": "An open-source original Xbox emulator.",
-      "latest_version": "0.8.140",
-      "release_date": "2026-12-05",
+      "latest_version": "0.8.141",
+      "release_date": "2026-12-15",
       "website": "https://xemu.app/",
       "github": "xemu-project/xemu",
       "download_url": "https://github.com/xemu-project/xemu/releases",
