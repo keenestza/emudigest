@@ -1,13 +1,13 @@
 {
-  "last_checked": "2026-12-15T03:20:32Z",
+  "last_checked": "2026-12-16T02:51:07Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
     "deadinside28/bloodborne_pc": {
-      "release_id": 427317456,
-      "latest_version": "0.7",
-      "latest_date": "2026-10-28T23:58:29Z",
-      "latest_url": "https://github.com/deadinside28/bloodborne_pc/releases/tag/0.7"
+      "release_id": 483017466,
+      "latest_version": "0.8-pre1",
+      "latest_date": "2026-12-15T10:12:02Z",
+      "latest_url": "https://github.com/deadinside28/bloodborne_pc/releases/tag/0.8-pre1"
     },
     "gibletto/sfIII3-cps3-decomp": {
       "commit_sha": "d440837003292a6521f85f0c57752c7b5f30255b",
@@ -16,10 +16,10 @@
       "latest_url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/d440837003292a6521f85f0c57752c7b5f30255b"
     },
     "GiZcesi/OpenTricky": {
-      "release_id": 444193445,
-      "latest_version": "v0.1.6",
-      "latest_date": "2026-11-13T12:17:52Z",
-      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.6"
+      "release_id": 483370607,
+      "latest_version": "v0.1.7",
+      "latest_date": "2026-12-15T14:38:32Z",
+      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.7"
     },
     "goliathret/EdgeOfTimeRecomp": {
       "release_id": 429400128,
@@ -88,6 +88,24 @@
     }
   },
   "updates": [
+    {
+      "id": "release:GiZcesi/OpenTricky:483370607",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2026-12-15T14:38:32Z",
+      "version": "v0.1.7",
+      "summary": "Eighth public release of OpenTricky: online play, in public beta. Race other riders over the internet: sign in with Discord (or join a friend's room with its code), create or join a room of up to 6 riders, vote for the t…",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.7"
+    },
+    {
+      "id": "release:deadinside28/bloodborne_pc:483017466",
+      "repo": "deadinside28/bloodborne_pc",
+      "type": "Release",
+      "date": "2026-12-15T10:12:02Z",
+      "version": "0.8-pre1",
+      "summary": "0.8-pre1 is an early testing pre-release on the testing branch introducing the new v2 shader translator, V2Ready bindless pipeline path, full GPL shader precompilation, and the move to GPL-3.0-or-later with additional te…",
+      "url": "https://github.com/deadinside28/bloodborne_pc/releases/tag/0.8-pre1"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:480751658",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -969,24 +987,6 @@
       "version": "v0.10.31",
       "summary": "Sound on hot phones (#176). When a phone got hot and slowed its cores down, the sound crackled late in long races, and it could feel like slow motion, though the race itself kept real time.",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.31"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:422875722",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-24T17:25:17Z",
-      "version": "v0.10.30",
-      "summary": "Right colours when the render size matches the screen. On Android, when the render size was exactly the screen's size (for example a 1920x1080 screen at render scale 150%), red and blue were swapped: Sonic turned red, th…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.30"
-    },
-    {
-      "id": "release:OpenCommunityEdition/OpenCE:422439534",
-      "repo": "OpenCommunityEdition/OpenCE",
-      "type": "Release",
-      "date": "2026-10-24T01:15:01Z",
-      "version": "build-268",
-      "summary": "2 builds since the last check. See the latest build notes.",
-      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-268"
     }
   ]
 }
