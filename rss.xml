@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>virtualjaguar-libretro updated to v3.16.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Virtual Jaguar v3.16.0</description>
+    <pubDate>2026-12-17T11:59:38Z</pubDate>
+  </item>
+  <item>
     <title>lichii updated to vbuild-715</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Metroid Prime 4: Beyond (Nintendo Switch 2 Edition) no longer skips the shader that draws the Scan...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>kernel: remove event queue wait logging by @Nawid3333 in https://github.com/KytyPS5/KytyPS5/pull/256...</description>
     <pubDate>2026-11-27T01:13:00Z</pubDate>
-  </item>
-  <item>
-    <title>lichii updated to vbuild-410</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Changes since build 386</description>
-    <pubDate>2026-11-25T16:19:20Z</pubDate>
   </item>
 </channel>
 </rss>

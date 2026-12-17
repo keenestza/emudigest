@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-17T03:43:11Z",
+  "last_updated": "2026-12-17T11:59:45Z",
   "feed": [
+    {
+      "emulator_id": "virtualjaguar-libretro",
+      "version": "3.16.0",
+      "date": "2026-12-17T11:59:38Z",
+      "message": "Virtual Jaguar v3.16.0"
+    },
     {
       "emulator_id": "lichii",
       "version": "build-715",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-20-a1fc5ae",
       "date": "2026-11-20T05:27:04Z",
       "message": "network: accept SOONESBCAST on Windows (BO2 local lobby, 1752) by @HarrySpruce in https://github.com..."
-    },
-    {
-      "emulator_id": "ruffle",
-      "version": "0.8.0",
-      "date": "2026-11-19T23:58:05Z",
-      "message": "web/extension: Don't check last version status when submitting to AMO by @torokati44 in https://gith..."
     }
   ],
   "emulators": [
@@ -1299,8 +1299,8 @@
       "name": "Virtual Jaguar libretro",
       "category": "Atari Jaguar",
       "description": "Atari Jaguar and Jaguar CD emulator core for RetroArch.",
-      "latest_version": "3.15.0",
-      "release_date": "2026-12-08",
+      "latest_version": "3.16.0",
+      "release_date": "2026-12-17",
       "website": "https://github.com/libretro/virtualjaguar-libretro",
       "github": "libretro/virtualjaguar-libretro",
       "download_url": "https://github.com/libretro/virtualjaguar-libretro/releases",
