@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-16T08:12:13Z",
+  "last_updated": "2026-12-17T03:43:11Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-715",
+      "date": "2026-12-17T03:43:09Z",
+      "message": "- Metroid Prime 4: Beyond (Nintendo Switch 2 Edition) no longer skips the shader that draws the Scan..."
+    },
+    {
+      "emulator_id": "ppsspp",
+      "version": "2.0.1",
+      "date": "2026-12-17T03:42:56Z",
+      "message": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/..."
+    },
     {
       "emulator_id": "xemu",
       "version": "0.8.141",
@@ -288,18 +300,6 @@
       "version": "0.8.0",
       "date": "2026-11-19T23:58:05Z",
       "message": "web/extension: Don't check last version status when submitting to AMO by @torokati44 in https://gith..."
-    },
-    {
-      "emulator_id": "virtualjaguar-libretro",
-      "version": "3.13.1",
-      "date": "2026-11-19T23:58:04Z",
-      "message": "Virtual Jaguar v3.13.1"
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-19-861b07b",
-      "date": "2026-11-19T23:57:55Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-19-7f145b0...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -797,8 +797,8 @@
       "name": "PPSSPP",
       "category": "PSP",
       "description": "Fast and portable PSP emulator running on almost every platform.",
-      "latest_version": "2.0",
-      "release_date": "2026-12-09",
+      "latest_version": "2.0.1",
+      "release_date": "2026-12-16",
       "website": "https://www.ppsspp.org/",
       "github": "hrydgard/ppsspp",
       "download_url": "https://www.ppsspp.org/downloads.html",
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-650",
-      "release_date": "2026-12-10",
+      "latest_version": "build-715",
+      "release_date": "2026-12-16",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
