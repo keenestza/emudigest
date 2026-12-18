@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T14:02:46Z",
+  "last_checked": "2026-12-18T13:42:28Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 480751658,
-      "latest_version": "build-567",
-      "latest_date": "2026-12-13T19:50:31Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-567"
+      "release_id": 486990451,
+      "latest_version": "build-616",
+      "latest_date": "2026-12-17T20:34:30Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-616"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -64,10 +64,10 @@
       "latest_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
     },
     "YuutaTsubasa/Free-Riders-Recompiled": {
-      "release_id": 485567643,
-      "latest_version": "v0.10.80",
-      "latest_date": "2026-12-16T22:51:40Z",
-      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.80"
+      "release_id": 487163363,
+      "latest_version": "v0.10.81",
+      "latest_date": "2026-12-17T23:21:13Z",
+      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.81"
     },
     "NoRain211/doaxvb-re": {
       "release_id": 461393663,
@@ -88,6 +88,24 @@
     }
   },
   "updates": [
+    {
+      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:487163363",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "type": "Release",
+      "date": "2026-12-17T23:21:13Z",
+      "version": "v0.10.81",
+      "summary": "World Grand Prix: the \"(RB) World Grand Prix\" tag no longer appears during races (#485). The tag belongs to Free Race's course page only. It now goes away the moment you leave the menus for a race, so it no longer shows …",
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.81"
+    },
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:486990451",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-17T20:34:30Z",
+      "version": "build-616",
+      "summary": "Network version: 46",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-616"
+    },
     {
       "id": "release:GiZcesi/OpenTricky:486427609",
       "repo": "GiZcesi/OpenTricky",
@@ -969,24 +987,6 @@
       "version": "v0.10.34",
       "summary": "Faster on slow processors (#176). The game's translated code now keeps the Xbox 360 processor's registers in the host processor's own registers instead of in memory, the way Unleashed Recompiled does. Where the original …",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.34"
-    },
-    {
-      "id": "release:OpenCommunityEdition/OpenCE:423029264",
-      "repo": "OpenCommunityEdition/OpenCE",
-      "type": "Release",
-      "date": "2026-10-24T22:57:52Z",
-      "version": "build-273",
-      "summary": "3 builds since the last check. See the latest build notes.",
-      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-273"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:423027529",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-24T22:53:31Z",
-      "version": "v0.10.33",
-      "summary": "Ultrawide: Grand Prix mission counters move with their panel. In a World Grand Prix Ring Challenge on a wide screen, the panel at the left moved to the edge but the ring count, its target and the record stayed in the mid…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.33"
     }
   ]
 }
