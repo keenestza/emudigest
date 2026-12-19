@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T13:42:28Z",
+  "last_checked": "2026-12-19T12:59:49Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 486990451,
-      "latest_version": "build-616",
-      "latest_date": "2026-12-17T20:34:30Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-616"
+      "release_id": 488561326,
+      "latest_version": "build-622",
+      "latest_date": "2026-12-18T22:43:55Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-622"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -64,10 +64,10 @@
       "latest_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
     },
     "YuutaTsubasa/Free-Riders-Recompiled": {
-      "release_id": 487163363,
-      "latest_version": "v0.10.81",
-      "latest_date": "2026-12-17T23:21:13Z",
-      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.81"
+      "release_id": 488325028,
+      "latest_version": "v0.10.82",
+      "latest_date": "2026-12-18T18:42:35Z",
+      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.82"
     },
     "NoRain211/doaxvb-re": {
       "release_id": 461393663,
@@ -88,6 +88,24 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:488561326",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-18T22:43:55Z",
+      "version": "build-622",
+      "summary": "Network version: 46",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-622"
+    },
+    {
+      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:488325028",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "type": "Release",
+      "date": "2026-12-18T18:42:35Z",
+      "version": "v0.10.82",
+      "summary": "Bike Gear: spinning the left stick on a kicker jump now does a trick and raises the trick rank (#489). Before, a bike only did a trick when you raised one hand, as with the Kinect, and a gamepad has no way to do that. So…",
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.82"
+    },
     {
       "id": "release:YuutaTsubasa/Free-Riders-Recompiled:487163363",
       "repo": "YuutaTsubasa/Free-Riders-Recompiled",
@@ -969,24 +987,6 @@
       "version": "build-289",
       "summary": "5 builds since the last check. Highlights: Write the join screen's menu file again with the browser word for a refused name (tools/portsettings.py)",
       "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-289"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:423868797",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-26T04:50:31Z",
-      "version": "v0.10.35",
-      "summary": "Achievements in the game (#288).",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.35"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:423759821",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-26T00:49:52Z",
-      "version": "v0.10.34",
-      "summary": "Faster on slow processors (#176). The game's translated code now keeps the Xbox 360 processor's registers in the host processor's own registers instead of in memory, the way Unleashed Recompiled does. Where the original …",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.34"
     }
   ]
 }
