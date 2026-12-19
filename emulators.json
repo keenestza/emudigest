@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-18T11:41:57Z",
+  "last_updated": "2026-12-19T02:53:46Z",
   "feed": [
+    {
+      "emulator_id": "gearcoleco",
+      "version": "1.8.3",
+      "date": "2026-12-19T02:53:38Z",
+      "message": "- \ud83d\udcbe Automatic save and load state options"
+    },
+    {
+      "emulator_id": "geargrafx",
+      "version": "1.8.11",
+      "date": "2026-12-19T02:53:37Z",
+      "message": "- \ud83d\udcbe Automatic save and load state options"
+    },
     {
       "emulator_id": "casso",
       "version": "1.34.2",
@@ -288,18 +300,6 @@
       "version": "1.8.9",
       "date": "2026-11-21T04:31:45Z",
       "message": "- \ud83c\udfa8 VCE black and white mode support"
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-366",
-      "date": "2026-11-20T23:26:55Z",
-      "message": "Changes since build 341"
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-20-a21fd80",
-      "date": "2026-11-20T23:26:45Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-20-a1fc5ae...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -1163,8 +1163,8 @@
       "name": "Geargrafx",
       "category": "PC Engine / TurboGrafx-16",
       "description": "PC Engine and TurboGrafx-16 emulator with debugging features.",
-      "latest_version": "1.8.10",
-      "release_date": "2026-11-28",
+      "latest_version": "1.8.11",
+      "release_date": "2026-12-19",
       "website": "https://github.com/drhelius/Geargrafx",
       "github": "drhelius/Geargrafx",
       "download_url": "https://github.com/drhelius/Geargrafx/releases",
@@ -1198,8 +1198,8 @@
       "name": "Gearcoleco",
       "category": "ColecoVision",
       "description": "ColecoVision emulator with debugger and cross-platform builds.",
-      "latest_version": "1.8.2",
-      "release_date": "2026-11-29",
+      "latest_version": "1.8.3",
+      "release_date": "2026-12-19",
       "website": "https://github.com/drhelius/Gearcoleco",
       "github": "drhelius/Gearcoleco",
       "download_url": "https://github.com/drhelius/Gearcoleco/releases",
