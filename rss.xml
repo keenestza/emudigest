@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>eglantine updated to v1.1.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Added experimental save states: save and load .egss files from the Emulation menu, with nine</description>
+    <pubDate>2026-12-20T20:50:39Z</pubDate>
+  </item>
+  <item>
+    <title>genesis-plus-gx updated to v1.7.5-RC-20261220</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>New tag release created.</description>
+    <pubDate>2026-12-20T20:50:28Z</pubDate>
+  </item>
+  <item>
     <title>lichii updated to vbuild-731</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Faster shader compilation & boot: Reworked Vulkan shader compilation with asynchronous stage trans...</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Fixed code bug that only enabled EXEPACK handling for OSFREE builds.</description>
     <pubDate>2026-12-02T09:36:52Z</pubDate>
-  </item>
-  <item>
-    <title>kytyps5 updated to vKytyPS5-2026-11-30-86a5da1</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Show VR support badges for games by @Ekt0re in https://github.com/KytyPS5/KytyPS5/pull/2634</description>
-    <pubDate>2026-12-01T07:59:35Z</pubDate>
-  </item>
-  <item>
-    <title>sharpemu updated to v0.0.8-release.2</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Automated SharpEmu v0.0.8-release.2 build for commit [e0a1096](https://github.com/sharpemu/sharpemu/...</description>
-    <pubDate>2026-12-01T07:59:34Z</pubDate>
   </item>
 </channel>
 </rss>

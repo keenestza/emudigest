@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-20T16:25:57Z",
+  "last_updated": "2026-12-20T20:50:41Z",
   "feed": [
+    {
+      "emulator_id": "eglantine",
+      "version": "1.1.0",
+      "date": "2026-12-20T20:50:39Z",
+      "message": "- Added experimental save states: save and load .egss files from the Emulation menu, with nine"
+    },
+    {
+      "emulator_id": "genesis-plus-gx",
+      "version": "1.7.5-RC-20261220",
+      "date": "2026-12-20T20:50:28Z",
+      "message": "New tag release created."
+    },
     {
       "emulator_id": "lichii",
       "version": "build-731",
@@ -288,18 +300,6 @@
       "version": "KytyPS5-2026-11-21-6133172",
       "date": "2026-11-22T03:46:19Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-21-39936ff...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "fceux",
-      "version": "2.8.0",
-      "date": "2026-11-21T22:30:15Z",
-      "message": "The 2.8.0 release adds RetroAchievements support, a Lua source debugger, a built-in performance prof..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-21-39936ff",
-      "date": "2026-11-21T13:48:32Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-21-727ccd1...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -881,8 +881,8 @@
       "name": "Genesis Plus GX",
       "category": "Sega",
       "description": "Highly accurate emulator for Genesis, Mega Drive, Sega CD, and Master System.",
-      "latest_version": "0.0.0",
-      "release_date": "2024-01-01",
+      "latest_version": "1.7.5-RC-20261220",
+      "release_date": "2026-12-20",
       "website": "https://github.com/ekeeke/Genesis-Plus-GX",
       "github": "ekeeke/Genesis-Plus-GX",
       "download_url": "https://github.com/ekeeke/Genesis-Plus-GX/releases",
@@ -1494,8 +1494,8 @@
       "name": "Eglantine",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch 2 emulator. Compatibility and stability are highly limited.",
-      "latest_version": "1.0.1",
-      "release_date": "2026-12-11",
+      "latest_version": "1.1.0",
+      "release_date": "2026-12-20",
       "website": "https://github.com/Eglantine-Community/Eglantine",
       "github": "Eglantine-Community/Eglantine",
       "download_url": "https://github.com/Eglantine-Community/Eglantine/releases",
