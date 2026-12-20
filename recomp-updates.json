@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-19T12:59:49Z",
+  "last_checked": "2026-12-20T13:06:21Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -16,10 +16,10 @@
       "latest_url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/d440837003292a6521f85f0c57752c7b5f30255b"
     },
     "GiZcesi/OpenTricky": {
-      "release_id": 486427609,
-      "latest_version": "v0.1.8",
-      "latest_date": "2026-12-17T13:37:38Z",
-      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.8"
+      "release_id": 489409889,
+      "latest_version": "v0.1.9",
+      "latest_date": "2026-12-19T20:08:40Z",
+      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.9"
     },
     "goliathret/EdgeOfTimeRecomp": {
       "release_id": 429400128,
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 488561326,
-      "latest_version": "build-622",
-      "latest_date": "2026-12-18T22:43:55Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-622"
+      "release_id": 489639672,
+      "latest_version": "build-633",
+      "latest_date": "2026-12-20T02:27:19Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-633"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,24 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:489639672",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-20T02:27:19Z",
+      "version": "build-633",
+      "summary": "Network version: 46",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-633"
+    },
+    {
+      "id": "release:GiZcesi/OpenTricky:489409889",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2026-12-19T20:08:40Z",
+      "version": "v0.1.9",
+      "summary": "Tenth public release of OpenTricky: fixes first, for the online beta and for the game itself. The other riders' Uber tricks are the right ones, a Showoff's snowflakes no longer vanish without anyone having them, legs no …",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.9"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:488561326",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -969,24 +987,6 @@
       "version": "v0.10.36",
       "summary": "Faster Android races (#176). The Android game is now built with profile-guided optimisation: the compiler first watched the game run on a phone (two races and the title screen) and now arranges its code by how it actuall…",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.36"
-    },
-    {
-      "id": "release:OpenCommunityEdition/OpenCE:425349914",
-      "repo": "OpenCommunityEdition/OpenCE",
-      "type": "Release",
-      "date": "2026-10-27T11:11:03Z",
-      "version": "build-301",
-      "summary": "4 builds since the last check. See the latest build notes.",
-      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-301"
-    },
-    {
-      "id": "release:OpenCommunityEdition/OpenCE:424240839",
-      "repo": "OpenCommunityEdition/OpenCE",
-      "type": "Release",
-      "date": "2026-10-26T12:46:10Z",
-      "version": "build-289",
-      "summary": "5 builds since the last check. Highlights: Write the join screen's menu file again with the browser word for a refused name (tools/portsettings.py)",
-      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-289"
     }
   ]
 }
