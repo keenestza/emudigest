@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>lichii updated to vbuild-731</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Faster shader compilation & boot: Reworked Vulkan shader compilation with asynchronous stage trans...</description>
+    <pubDate>2026-12-20T16:25:55Z</pubDate>
+  </item>
+  <item>
+    <title>sharpemu updated to v0.0.10-obsidian</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Automated SharpEmu v0.0.10-obsidian build for commit [5499cad](https://github.com/sharpemu/sharpemu/...</description>
+    <pubDate>2026-12-20T16:25:41Z</pubDate>
+  </item>
+  <item>
     <title>gearcoleco updated to v1.8.3</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- 💾 Automatic save and load state options</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Automated SharpEmu v0.0.8-release.2 build for commit [e0a1096](https://github.com/sharpemu/sharpemu/...</description>
     <pubDate>2026-12-01T07:59:34Z</pubDate>
-  </item>
-  <item>
-    <title>rpcs3 updated to v0.0.44</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Please note that our version increases are landmarks and not stable builds</description>
-    <pubDate>2026-12-01T07:59:33Z</pubDate>
-  </item>
-  <item>
-    <title>gearcoleco updated to v1.8.2</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- 📦 Nintendo Switch 2 libretro core</description>
-    <pubDate>2026-11-29T23:25:31Z</pubDate>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-19T02:53:46Z",
+  "last_updated": "2026-12-20T16:25:57Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-731",
+      "date": "2026-12-20T16:25:55Z",
+      "message": "- Faster shader compilation & boot: Reworked Vulkan shader compilation with asynchronous stage trans..."
+    },
+    {
+      "emulator_id": "sharpemu",
+      "version": "0.0.10-obsidian",
+      "date": "2026-12-20T16:25:41Z",
+      "message": "Automated SharpEmu v0.0.10-obsidian build for commit [5499cad](https://github.com/sharpemu/sharpemu/..."
+    },
     {
       "emulator_id": "gearcoleco",
       "version": "1.8.3",
@@ -288,18 +300,6 @@
       "version": "KytyPS5-2026-11-21-39936ff",
       "date": "2026-11-21T13:48:32Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-21-727ccd1...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "gearcoleco",
-      "version": "1.8.1",
-      "date": "2026-11-21T04:31:46Z",
-      "message": "- \ud83d\udc1b Bug fixes and improvements"
-    },
-    {
-      "emulator_id": "geargrafx",
-      "version": "1.8.9",
-      "date": "2026-11-21T04:31:45Z",
-      "message": "- \ud83c\udfa8 VCE black and white mode support"
     }
   ],
   "emulators": [
@@ -763,8 +763,8 @@
       "name": "SharpEmu",
       "category": "PlayStation 5",
       "description": "Experimental open-source PlayStation 5 emulator under active development.",
-      "latest_version": "0.0.9-violet",
-      "release_date": "2026-12-04",
+      "latest_version": "0.0.10-obsidian",
+      "release_date": "2026-12-20",
       "website": "https://sharpemu.app/",
       "github": "sharpemu/sharpemu",
       "download_url": "https://github.com/sharpemu/sharpemu/releases",
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-715",
-      "release_date": "2026-12-16",
+      "latest_version": "build-731",
+      "release_date": "2026-12-20",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
