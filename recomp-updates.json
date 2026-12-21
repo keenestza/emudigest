@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T13:06:21Z",
+  "last_checked": "2026-12-21T16:43:07Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 489639672,
-      "latest_version": "build-633",
-      "latest_date": "2026-12-20T02:27:19Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-633"
+      "release_id": 490508896,
+      "latest_version": "build-642",
+      "latest_date": "2026-12-20T23:35:22Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-642"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:490508896",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-20T23:35:22Z",
+      "version": "build-642",
+      "summary": "2 builds since the last check. See the latest build notes.",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-642"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:489639672",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -978,15 +987,6 @@
       "version": "v0.6.0",
       "summary": "0.6.0 Beta builds on RC1 and replaces 0.5.3 as the recommended download.",
       "url": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.6.0"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:425822317",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-27T18:14:23Z",
-      "version": "v0.10.36",
-      "summary": "Faster Android races (#176). The Android game is now built with profile-guided optimisation: the compiler first watched the game run on a phone (two races and the title screen) and now arranges its code by how it actuall…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.36"
     }
   ]
 }
