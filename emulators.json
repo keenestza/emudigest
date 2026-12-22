@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-20T20:50:41Z",
+  "last_updated": "2026-12-22T22:34:49Z",
   "feed": [
+    {
+      "emulator_id": "ppsspp",
+      "version": "2.0.2",
+      "date": "2026-12-22T22:34:26Z",
+      "message": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/..."
+    },
     {
       "emulator_id": "eglantine",
       "version": "1.1.0",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-22-a0b083c",
       "date": "2026-11-22T13:41:26Z",
       "message": "userservice: bind sceUserServiceTerminate to its own NID and implement sceUserServiceGetForegroundUs..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-21-6133172",
-      "date": "2026-11-22T03:46:19Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-21-39936ff...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -797,8 +797,8 @@
       "name": "PPSSPP",
       "category": "PSP",
       "description": "Fast and portable PSP emulator running on almost every platform.",
-      "latest_version": "2.0.1",
-      "release_date": "2026-12-16",
+      "latest_version": "2.0.2",
+      "release_date": "2026-12-22",
       "website": "https://www.ppsspp.org/",
       "github": "hrydgard/ppsspp",
       "download_url": "https://www.ppsspp.org/downloads.html",

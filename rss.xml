@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>ppsspp updated to v2.0.2</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/...</description>
+    <pubDate>2026-12-22T22:34:26Z</pubDate>
+  </item>
+  <item>
     <title>eglantine updated to v1.1.0</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Added experimental save states: save and load .egss files from the Emulation menu, with nine</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>![Lichii build 457](https://api-nightly.capy.ai/pr-assets/BfYjBZ0F8UKD6MlTu7bsTbZPIYHgTP5OMwyI7IpZvL...</description>
     <pubDate>2026-12-02T09:36:58Z</pubDate>
-  </item>
-  <item>
-    <title>dosbox-x updated to vdosbox-x-v2026.12.01</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- Fixed code bug that only enabled EXEPACK handling for OSFREE builds.</description>
-    <pubDate>2026-12-02T09:36:52Z</pubDate>
   </item>
 </channel>
 </rss>
