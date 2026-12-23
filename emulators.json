@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-22T22:34:49Z",
+  "last_updated": "2026-12-23T22:21:35Z",
   "feed": [
+    {
+      "emulator_id": "shadps4",
+      "version": ".0.22.0",
+      "date": "2026-12-23T22:21:17Z",
+      "message": "Hi there again . How you gonna spend Christmas without a new shadps4 release? Now it is the time to ..."
+    },
     {
       "emulator_id": "ppsspp",
       "version": "2.0.2",
@@ -294,12 +300,6 @@
       "version": "build-386",
       "date": "2026-11-22T13:41:44Z",
       "message": "Changes since build 366"
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-22-a0b083c",
-      "date": "2026-11-22T13:41:26Z",
-      "message": "userservice: bind sceUserServiceTerminate to its own NID and implement sceUserServiceGetForegroundUs..."
     }
   ],
   "emulators": [
@@ -731,8 +731,8 @@
       "name": "shadPS4",
       "category": "PlayStation 4",
       "description": "An early-stage PlayStation 4 emulator making rapid progress.",
-      "latest_version": ".0.21.0",
-      "release_date": "2026-10-30",
+      "latest_version": ".0.22.0",
+      "release_date": "2026-12-23",
       "website": "https://shadps4.net/",
       "github": "shadps4-emu/shadPS4",
       "download_url": "https://github.com/shadps4-emu/shadPS4/releases",
