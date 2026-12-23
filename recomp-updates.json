@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-22T14:50:55Z",
+  "last_checked": "2026-12-23T14:42:39Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 490508896,
-      "latest_version": "build-642",
-      "latest_date": "2026-12-20T23:35:22Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-642"
+      "release_id": 493276082,
+      "latest_version": "build-644",
+      "latest_date": "2026-12-22T17:47:43Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-644"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -64,10 +64,10 @@
       "latest_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
     },
     "YuutaTsubasa/Free-Riders-Recompiled": {
-      "release_id": 488325028,
-      "latest_version": "v0.10.82",
-      "latest_date": "2026-12-18T18:42:35Z",
-      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.82"
+      "release_id": 494643431,
+      "latest_version": "v0.10.83",
+      "latest_date": "2026-12-23T13:38:47Z",
+      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.83"
     },
     "NoRain211/doaxvb-re": {
       "release_id": 461393663,
@@ -88,6 +88,24 @@
     }
   },
   "updates": [
+    {
+      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:494643431",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "type": "Release",
+      "date": "2026-12-23T13:38:47Z",
+      "version": "v0.10.83",
+      "summary": "Smooth motion (Graphics page, off by default). On a display faster than 60 Hz, races show extra in-between pictures made from two game frames, so motion looks smoother. The game itself still runs at 60 fps, and the pictu…",
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.83"
+    },
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:493276082",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-22T17:47:43Z",
+      "version": "build-644",
+      "summary": "Network version: 46",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-644"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:490508896",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -969,24 +987,6 @@
       "version": "build-314",
       "summary": "2 builds since the last check. See the latest build notes.",
       "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-314"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:426211239",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-28T02:51:54Z",
-      "version": "v0.10.37",
-      "summary": "Sharp scaling (#301). The launcher has a new switch, Graphics › Sharp scaling, right under Render Size. When the game's picture is smaller than your window or screen (for example Render Size Original — 720 lines — on a 1…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.37"
-    },
-    {
-      "id": "release:NoRain211/doaxvb-re:426130366",
-      "repo": "NoRain211/doaxvb-re",
-      "type": "Release",
-      "date": "2026-10-28T00:20:54Z",
-      "version": "v0.6.0",
-      "summary": "0.6.0 Beta builds on RC1 and replaces 0.5.3 as the recommended download.",
-      "url": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.6.0"
     }
   ]
 }
