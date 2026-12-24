@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-24T03:54:11Z",
+  "last_updated": "2026-12-24T12:53:43Z",
   "feed": [
+    {
+      "emulator_id": "mgba",
+      "version": "0.11.0",
+      "date": "2026-12-24T12:53:18Z",
+      "message": "New update available!"
+    },
     {
       "emulator_id": "lichii",
       "version": "build-753",
@@ -294,12 +300,6 @@
       "version": "2127.0",
       "date": "2026-11-24T03:31:58Z",
       "message": "Azahar 2127.0 is arguably the single largest update we have ever published, and is a truly monumenta..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-23-578f2d4",
-      "date": "2026-11-23T16:40:49Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-23-bd4a9e7...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -543,8 +543,8 @@
       "name": "mGBA",
       "category": "GBA",
       "description": "Fast and accurate Game Boy Advance emulator with link cable support.",
-      "latest_version": "0.10.5",
-      "release_date": "2025-03-09",
+      "latest_version": "0.11.0",
+      "release_date": "2026-12-24",
       "website": "https://mgba.io/",
       "github": "mgba-emu/mgba",
       "download_url": "https://mgba.io/downloads.html",
