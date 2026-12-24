@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-23T22:21:35Z",
+  "last_updated": "2026-12-24T03:54:11Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-753",
+      "date": "2026-12-24T03:54:10Z",
+      "message": "- Send bug reports from inside Lichii: Press Ctrl+F12 or use Help \u2192 Report a Bug to send a report st..."
+    },
     {
       "emulator_id": "shadps4",
       "version": ".0.22.0",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-23-578f2d4",
       "date": "2026-11-23T16:40:49Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-23-bd4a9e7...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-386",
-      "date": "2026-11-22T13:41:44Z",
-      "message": "Changes since build 366"
     }
   ],
   "emulators": [
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-731",
-      "release_date": "2026-12-20",
+      "latest_version": "build-753",
+      "release_date": "2026-12-23",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
