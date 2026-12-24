@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-23T14:42:39Z",
+  "last_checked": "2026-12-24T14:42:49Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -16,10 +16,10 @@
       "latest_url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/d440837003292a6521f85f0c57752c7b5f30255b"
     },
     "GiZcesi/OpenTricky": {
-      "release_id": 489409889,
-      "latest_version": "v0.1.9",
-      "latest_date": "2026-12-19T20:08:40Z",
-      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.9"
+      "release_id": 495905721,
+      "latest_version": "v0.1.12",
+      "latest_date": "2026-12-24T09:42:35Z",
+      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.12"
     },
     "goliathret/EdgeOfTimeRecomp": {
       "release_id": 429400128,
@@ -88,6 +88,33 @@
     }
   },
   "updates": [
+    {
+      "id": "release:GiZcesi/OpenTricky:495905721",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2026-12-24T09:42:35Z",
+      "version": "v0.1.12",
+      "summary": "Thirteenth public release of OpenTricky, a short one for online play. If the relay between players fails during a race, the game finds another way and the race goes on: a player who can't be reached has 15 seconds to com…",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.12"
+    },
+    {
+      "id": "release:GiZcesi/OpenTricky:495450788",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2026-12-24T00:59:48Z",
+      "version": "v0.1.11",
+      "summary": "Twelfth public release of OpenTricky, a short one. A lap of Tokyo Megaplex you had ridden online could go uncounted: this is fixed. In a Showoff in teams, your score is in your team's colour, and RECORDS is simpler. This…",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.11"
+    },
+    {
+      "id": "release:GiZcesi/OpenTricky:495201101",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2026-12-23T20:38:11Z",
+      "version": "v0.1.10",
+      "summary": "Eleventh public release of OpenTricky. A reset in an online Race puts you back where you last touched the course, and riders with a poor connection show close to where they really are. The HUD has the game's own letterin…",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.10"
+    },
     {
       "id": "release:YuutaTsubasa/Free-Riders-Recompiled:494643431",
       "repo": "YuutaTsubasa/Free-Riders-Recompiled",
@@ -960,33 +987,6 @@
       "version": "6f10efe",
       "summary": "Compiler stages with GEN_CHAIN_SCRATCH_R0 bit 2, PEP_RETURN_EXIT bit 2 and MDL_MUL_CONST bit 16; dead reads, dead stores and empty display hooks removed (PLS03 ground/air dispatch, cal_bg_speed_data, game_config, Flash_*",
       "url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/6f10efe9dd3c1452ccb25585f60bc8cce390cbed"
-    },
-    {
-      "id": "release:deadinside28/bloodborne_pc:427317456",
-      "repo": "deadinside28/bloodborne_pc",
-      "type": "Release",
-      "date": "2026-10-28T23:58:29Z",
-      "version": "0.7",
-      "summary": "bbport is the counterpart of Wine + DXVK for a single game: Bloodborne (v1.09), now on Linux",
-      "url": "https://github.com/deadinside28/bloodborne_pc/releases/tag/0.7"
-    },
-    {
-      "id": "commit:gibletto/sfIII3-cps3-decomp:edbac62fed733df1f74d0c2b6fc747fc791bb2f1",
-      "repo": "gibletto/sfIII3-cps3-decomp",
-      "type": "Development update",
-      "date": "2026-10-28T13:11:25Z",
-      "version": "edbac62",
-      "summary": "Sprite writers set the cell code through the pointer they assign, the script printer and the hit-box editor step with plain adds, the pitch LFO takes its depth inside the step product",
-      "url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/edbac62fed733df1f74d0c2b6fc747fc791bb2f1"
-    },
-    {
-      "id": "release:OpenCommunityEdition/OpenCE:426327014",
-      "repo": "OpenCommunityEdition/OpenCE",
-      "type": "Release",
-      "date": "2026-10-28T06:27:16Z",
-      "version": "build-314",
-      "summary": "2 builds since the last check. See the latest build notes.",
-      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-314"
     }
   ]
 }
