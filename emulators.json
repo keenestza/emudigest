@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-25T03:39:59Z",
+  "last_updated": "2026-12-25T22:15:36Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-817",
+      "date": "2026-12-25T22:15:35Z",
+      "message": "Have you ever used Help \u203a Restore Previous Version? Read this before you update. Your own files in t..."
+    },
     {
       "emulator_id": "lichii",
       "version": "build-797",
@@ -294,12 +300,6 @@
       "version": "2127.0.1",
       "date": "2026-11-25T01:41:07Z",
       "message": "This update is an amendment to Azahar 2127.0 that fixes two prominent issues which were discovered p..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-24-b446af9",
-      "date": "2026-11-24T16:36:32Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-24-96842fe...KytyPS5-2026..."
     }
   ],
   "emulators": [
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-797",
-      "release_date": "2026-12-24",
+      "latest_version": "build-817",
+      "release_date": "2026-12-25",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",

@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>lichii updated to vbuild-817</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Have you ever used Help › Restore Previous Version? Read this before you update. Your own files in t...</description>
+    <pubDate>2026-12-25T22:15:35Z</pubDate>
+  </item>
+  <item>
     <title>lichii updated to vbuild-797</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- AMD cards on Windows: Avoids crashes inside AMD's driver in Switch 2 games, on RX 7000 and RX 9000...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Virtual Jaguar v3.14.0</description>
     <pubDate>2026-12-07T17:43:36Z</pubDate>
-  </item>
-  <item>
-    <title>casso updated to v1.33.1</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- Trackstar disk images (.app), 40 and 80 tracks.</description>
-    <pubDate>2026-12-06T04:35:01Z</pubDate>
   </item>
 </channel>
 </rss>
