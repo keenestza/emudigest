@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>lichii updated to vbuild-797</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- AMD cards on Windows: Avoids crashes inside AMD's driver in Switch 2 games, on RX 7000 and RX 9000...</description>
+    <pubDate>2026-12-25T03:39:58Z</pubDate>
+  </item>
+  <item>
+    <title>sharpemu updated to v0.0.10-release.2</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Automated SharpEmu v0.0.10-release.2 build for commit [4bec27b](https://github.com/sharpemu/sharpemu...</description>
+    <pubDate>2026-12-25T03:39:47Z</pubDate>
+  </item>
+  <item>
     <title>vice updated to v3.11.0</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>New update available!</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Trackstar disk images (.app), 40 and 80 tracks.</description>
     <pubDate>2026-12-06T04:35:01Z</pubDate>
-  </item>
-  <item>
-    <title>xemu updated to v0.8.140</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>3213 - nv2a: Round rcc/rcp towards zero to match HW (@abaire)</description>
-    <pubDate>2026-12-05T23:32:20Z</pubDate>
-  </item>
-  <item>
-    <title>casso updated to v1.33.0</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- The Apple //c Plus, with its built-in 3.5-inch drive and external drives on</description>
-    <pubDate>2026-12-05T04:56:17Z</pubDate>
   </item>
 </channel>
 </rss>

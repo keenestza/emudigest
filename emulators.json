@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-24T22:17:07Z",
+  "last_updated": "2026-12-25T03:39:59Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-797",
+      "date": "2026-12-25T03:39:58Z",
+      "message": "- AMD cards on Windows: Avoids crashes inside AMD's driver in Switch 2 games, on RX 7000 and RX 9000..."
+    },
+    {
+      "emulator_id": "sharpemu",
+      "version": "0.0.10-release.2",
+      "date": "2026-12-25T03:39:47Z",
+      "message": "Automated SharpEmu v0.0.10-release.2 build for commit [4bec27b](https://github.com/sharpemu/sharpemu..."
+    },
     {
       "emulator_id": "vice",
       "version": "3.11.0",
@@ -288,18 +300,6 @@
       "version": "KytyPS5-2026-11-24-b446af9",
       "date": "2026-11-24T16:36:32Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-24-96842fe...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-23-4e90654",
-      "date": "2026-11-24T03:32:01Z",
-      "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-23-7d0c350...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "sharpemu",
-      "version": "0.0.8-ember",
-      "date": "2026-11-24T03:32:00Z",
-      "message": "Automated SharpEmu v0.0.8-ember build for commit [86aec81](https://github.com/sharpemu/sharpemu/comm..."
     }
   ],
   "emulators": [
@@ -763,8 +763,8 @@
       "name": "SharpEmu",
       "category": "PlayStation 5",
       "description": "Experimental open-source PlayStation 5 emulator under active development.",
-      "latest_version": "0.0.10-obsidian",
-      "release_date": "2026-12-20",
+      "latest_version": "0.0.10-release.2",
+      "release_date": "2026-12-25",
       "website": "https://sharpemu.app/",
       "github": "sharpemu/sharpemu",
       "download_url": "https://github.com/sharpemu/sharpemu/releases",
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-753",
-      "release_date": "2026-12-23",
+      "latest_version": "build-797",
+      "release_date": "2026-12-24",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
