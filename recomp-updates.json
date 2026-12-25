@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-24T14:42:49Z",
+  "last_checked": "2026-12-25T14:35:57Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 493276082,
-      "latest_version": "build-644",
-      "latest_date": "2026-12-22T17:47:43Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-644"
+      "release_id": 496741231,
+      "latest_version": "build-695",
+      "latest_date": "2026-12-25T00:01:52Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-695"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:496741231",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-25T00:01:52Z",
+      "version": "build-695",
+      "summary": "2 builds since the last check. See the latest build notes.",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-695"
+    },
     {
       "id": "release:GiZcesi/OpenTricky:495905721",
       "repo": "GiZcesi/OpenTricky",
@@ -978,15 +987,6 @@
       "version": "build-326",
       "summary": "3 builds since the last check. See the latest build notes.",
       "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-326"
-    },
-    {
-      "id": "commit:gibletto/sfIII3-cps3-decomp:6f10efe9dd3c1452ccb25585f60bc8cce390cbed",
-      "repo": "gibletto/sfIII3-cps3-decomp",
-      "type": "Development update",
-      "date": "2026-10-29T11:09:34Z",
-      "version": "6f10efe",
-      "summary": "Compiler stages with GEN_CHAIN_SCRATCH_R0 bit 2, PEP_RETURN_EXIT bit 2 and MDL_MUL_CONST bit 16; dead reads, dead stores and empty display hooks removed (PLS03 ground/air dispatch, cal_bg_speed_data, game_config, Flash_*",
-      "url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/6f10efe9dd3c1452ccb25585f60bc8cce390cbed"
     }
   ]
 }
