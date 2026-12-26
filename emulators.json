@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-26T03:37:41Z",
+  "last_updated": "2026-12-26T12:01:29Z",
   "feed": [
+    {
+      "emulator_id": "casso",
+      "version": "1.35.1",
+      "date": "2026-12-26T12:01:22Z",
+      "message": "- Casso-1.35.1.msixbundle: start here. It works on Intel, AMD, and ARM PCs. Open it to install. Wind..."
+    },
     {
       "emulator_id": "casso",
       "version": "1.35.0",
@@ -294,12 +300,6 @@
       "version": "5.1",
       "date": "2026-11-25T16:19:00Z",
       "message": "- Fixed an AGA bug affecting invalid dual-playfield modes (1039)."
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-25-3057d08",
-      "date": "2026-11-25T16:18:52Z",
-      "message": "memory: stop logging clamped buffer ranges by @Nawid3333 in https://github.com/KytyPS5/KytyPS5/pull/..."
     }
   ],
   "emulators": [
@@ -1266,7 +1266,7 @@
       "name": "Casso",
       "category": "Apple II",
       "description": "Apple II family emulator with a built-in assembler and disk manager.",
-      "latest_version": "1.35.0",
+      "latest_version": "1.35.1",
       "release_date": "2026-12-26",
       "website": "https://github.com/relmer/Casso",
       "github": "relmer/Casso",
