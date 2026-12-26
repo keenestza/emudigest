@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>casso updated to v1.35.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Casso-1.35.0.msixbundle: start here. It works on Intel, AMD, and ARM PCs. Open it to install. Wind...</description>
+    <pubDate>2026-12-26T03:37:36Z</pubDate>
+  </item>
+  <item>
+    <title>rmg updated to v0.9.2</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>Fix cheat dialog allowing newlines in the notes</description>
+    <pubDate>2026-12-26T03:37:22Z</pubDate>
+  </item>
+  <item>
     <title>lichii updated to vbuild-817</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Have you ever used Help › Restore Previous Version? Read this before you update. Your own files in t...</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>Virtual Jaguar v3.15.0</description>
     <pubDate>2026-12-08T17:20:05Z</pubDate>
-  </item>
-  <item>
-    <title>casso updated to v1.33.2</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- Walkthroughs: a welcome card and a tour of the window on first launch, and</description>
-    <pubDate>2026-12-08T17:20:04Z</pubDate>
-  </item>
-  <item>
-    <title>virtualjaguar-libretro updated to v3.14.0</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Virtual Jaguar v3.14.0</description>
-    <pubDate>2026-12-07T17:43:36Z</pubDate>
   </item>
 </channel>
 </rss>
