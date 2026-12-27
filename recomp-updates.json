@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-26T13:59:56Z",
+  "last_checked": "2026-12-27T14:18:06Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 496741231,
-      "latest_version": "build-695",
-      "latest_date": "2026-12-25T00:01:52Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-695"
+      "release_id": 498799203,
+      "latest_version": "build-704",
+      "latest_date": "2026-12-26T19:54:15Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-704"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:498799203",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-26T19:54:15Z",
+      "version": "build-704",
+      "summary": "Network version: 46",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-704"
+    },
     {
       "id": "release:YuutaTsubasa/Free-Riders-Recompiled:498272644",
       "repo": "YuutaTsubasa/Free-Riders-Recompiled",
@@ -978,15 +987,6 @@
       "version": "build-335",
       "summary": "3 builds since the last check. Highlights: Check out haloportlimits.h in the release job; Revert #440, which hid the touch controls on phones with nothing plugged in",
       "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-335"
-    },
-    {
-      "id": "release:GiZcesi/OpenTricky:428375641",
-      "repo": "GiZcesi/OpenTricky",
-      "type": "Release",
-      "date": "2026-10-29T20:44:49Z",
-      "version": "v0.1.4",
-      "summary": "Fifth public release of OpenTricky, and the first stable one. Everything since 0.1.3 in one release: evenly paced frames, a race display in HD, new graphics options (most with a preview of each value), a cleaner launcher…",
-      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.4"
     }
   ]
 }
