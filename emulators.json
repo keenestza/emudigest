@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-26T12:01:29Z",
+  "last_updated": "2026-12-27T03:06:27Z",
   "feed": [
+    {
+      "emulator_id": "geargrafx",
+      "version": "1.9.0",
+      "date": "2026-12-27T03:06:19Z",
+      "message": "- \ud83c\udfaf Improved CPU, Video, CD-ROM and SuperGrafx accuracy (passes all hardware tests in [Turbo Tests](..."
+    },
     {
       "emulator_id": "casso",
       "version": "1.35.1",
@@ -294,12 +300,6 @@
       "version": "build-410",
       "date": "2026-11-25T16:19:20Z",
       "message": "Changes since build 386"
-    },
-    {
-      "emulator_id": "vamiga",
-      "version": "5.1",
-      "date": "2026-11-25T16:19:00Z",
-      "message": "- Fixed an AGA bug affecting invalid dual-playfield modes (1039)."
     }
   ],
   "emulators": [
@@ -1163,8 +1163,8 @@
       "name": "Geargrafx",
       "category": "PC Engine / TurboGrafx-16",
       "description": "PC Engine and TurboGrafx-16 emulator with debugging features.",
-      "latest_version": "1.8.11",
-      "release_date": "2026-12-19",
+      "latest_version": "1.9.0",
+      "release_date": "2026-12-26",
       "website": "https://github.com/drhelius/Geargrafx",
       "github": "drhelius/Geargrafx",
       "download_url": "https://github.com/drhelius/Geargrafx/releases",
