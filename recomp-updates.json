@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-27T14:18:06Z",
+  "last_checked": "2026-12-28T17:34:50Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -28,10 +28,10 @@
       "latest_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     },
     "OpenCommunityEdition/OpenCE": {
-      "release_id": 498799203,
-      "latest_version": "build-704",
-      "latest_date": "2026-12-26T19:54:15Z",
-      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-704"
+      "release_id": 499727912,
+      "latest_version": "build-706",
+      "latest_date": "2026-12-27T15:59:15Z",
+      "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-706"
     },
     "florinp93/hells-gate-recomp": {
       "release_id": 472219925,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:OpenCommunityEdition/OpenCE:499727912",
+      "repo": "OpenCommunityEdition/OpenCE",
+      "type": "Release",
+      "date": "2026-12-27T15:59:15Z",
+      "version": "build-706",
+      "summary": "Network version: 46",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-706"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:498799203",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -978,15 +987,6 @@
       "version": "efee606",
       "summary": "Name struct fields, hardware registers and table types; retire fake-match forms; build with compiler 6c10d2b",
       "url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/efee6066884db7aec355104e8bcb1ed4984f3df0"
-    },
-    {
-      "id": "release:OpenCommunityEdition/OpenCE:428617966",
-      "repo": "OpenCommunityEdition/OpenCE",
-      "type": "Release",
-      "date": "2026-10-30T03:16:20Z",
-      "version": "build-335",
-      "summary": "3 builds since the last check. Highlights: Check out haloportlimits.h in the release job; Revert #440, which hid the touch controls on phones with nothing plugged in",
-      "url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-335"
     }
   ]
 }
