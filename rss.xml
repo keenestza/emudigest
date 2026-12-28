@@ -5,6 +5,12 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>eglantine updated to v1.2.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Added a Quick Start wizard for first-time setup, profile import, game folders and controllers.</description>
+    <pubDate>2026-12-28T14:58:08Z</pubDate>
+  </item>
+  <item>
     <title>geargrafx updated to v1.9.0</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- 🎯 Improved CPU, Video, CD-ROM and SuperGrafx accuracy (passes all hardware tests in [Turbo Tests](...</description>
@@ -177,12 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>The 2.8.1 maintenance release fixes ROM loading and malformed IPS patch handling, improves video-fil...</description>
     <pubDate>2026-12-11T04:54:11Z</pubDate>
-  </item>
-  <item>
-    <title>ppsspp updated to v2.0</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/...</description>
-    <pubDate>2026-12-09T19:31:54Z</pubDate>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-27T03:06:27Z",
+  "last_updated": "2026-12-28T14:58:10Z",
   "feed": [
+    {
+      "emulator_id": "eglantine",
+      "version": "1.2.0",
+      "date": "2026-12-28T14:58:08Z",
+      "message": "- Added a Quick Start wizard for first-time setup, profile import, game folders and controllers."
+    },
     {
       "emulator_id": "geargrafx",
       "version": "1.9.0",
@@ -294,12 +300,6 @@
       "version": "KytyPS5-2026-11-26-61db2f8",
       "date": "2026-11-27T01:13:00Z",
       "message": "kernel: remove event queue wait logging by @Nawid3333 in https://github.com/KytyPS5/KytyPS5/pull/256..."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-410",
-      "date": "2026-11-25T16:19:20Z",
-      "message": "Changes since build 386"
     }
   ],
   "emulators": [
@@ -1494,8 +1494,8 @@
       "name": "Eglantine",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch 2 emulator. Compatibility and stability are highly limited.",
-      "latest_version": "1.1.0",
-      "release_date": "2026-12-20",
+      "latest_version": "1.2.0",
+      "release_date": "2026-12-28",
       "website": "https://github.com/Eglantine-Community/Eglantine",
       "github": "Eglantine-Community/Eglantine",
       "download_url": "https://github.com/Eglantine-Community/Eglantine/releases",
