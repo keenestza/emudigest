@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-28T14:58:10Z",
+  "last_updated": "2026-12-29T01:19:54Z",
   "feed": [
+    {
+      "emulator_id": "eglantine",
+      "version": "1.2.1",
+      "date": "2026-12-29T01:19:52Z",
+      "message": "Fixes and improvements"
+    },
     {
       "emulator_id": "eglantine",
       "version": "1.2.0",
@@ -294,12 +300,6 @@
       "version": "1.8.10",
       "date": "2026-11-28T14:39:26Z",
       "message": "- \ud83d\udd79\ufe0f Nintendo Switch 2 libretro core"
-    },
-    {
-      "emulator_id": "kytyps5",
-      "version": "KytyPS5-2026-11-26-61db2f8",
-      "date": "2026-11-27T01:13:00Z",
-      "message": "kernel: remove event queue wait logging by @Nawid3333 in https://github.com/KytyPS5/KytyPS5/pull/256..."
     }
   ],
   "emulators": [
@@ -1494,8 +1494,8 @@
       "name": "Eglantine",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch 2 emulator. Compatibility and stability are highly limited.",
-      "latest_version": "1.2.0",
-      "release_date": "2026-12-28",
+      "latest_version": "1.2.1",
+      "release_date": "2026-12-29",
       "website": "https://github.com/Eglantine-Community/Eglantine",
       "github": "Eglantine-Community/Eglantine",
       "download_url": "https://github.com/Eglantine-Community/Eglantine/releases",
