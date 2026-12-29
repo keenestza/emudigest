@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-29T14:06:11Z",
+  "last_updated": "2026-12-29T22:54:38Z",
   "feed": [
+    {
+      "emulator_id": "lichii",
+      "version": "build-861",
+      "date": "2026-12-29T22:54:36Z",
+      "message": "Updating from 2026.12.4 or older? Read this before you update. If you update from 2026.12.4 or older..."
+    },
     {
       "emulator_id": "virtualjaguar-libretro",
       "version": "3.17.0",
@@ -294,12 +300,6 @@
       "version": "0.0.44",
       "date": "2026-12-01T07:59:33Z",
       "message": "Please note that our version increases are landmarks and not stable builds"
-    },
-    {
-      "emulator_id": "gearcoleco",
-      "version": "1.8.2",
-      "date": "2026-11-29T23:25:31Z",
-      "message": "- \ud83d\udce6 Nintendo Switch 2 libretro core"
     }
   ],
   "emulators": [
@@ -1511,8 +1511,8 @@
       "name": "Lichii",
       "category": "Nintendo Switch 2",
       "description": "Very experimental Nintendo Switch and Switch 2 emulator. Switch 2 compatibility is early and limited.",
-      "latest_version": "build-817",
-      "release_date": "2026-12-25",
+      "latest_version": "build-861",
+      "release_date": "2026-12-29",
       "website": "https://github.com/zortos293/lichii",
       "github": "zortos293/lichii",
       "download_url": "https://github.com/zortos293/lichii/releases",
