@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-29T01:19:54Z",
+  "last_updated": "2026-12-29T14:06:11Z",
   "feed": [
+    {
+      "emulator_id": "virtualjaguar-libretro",
+      "version": "3.17.0",
+      "date": "2026-12-29T14:06:04Z",
+      "message": "Virtual Jaguar v3.17.0"
+    },
+    {
+      "emulator_id": "geargrafx",
+      "version": "1.9.1",
+      "date": "2026-12-29T14:06:01Z",
+      "message": "- \ud83c\udfaf Improved video accuracy (passes all hardware tests in [Turbo Tests 1.1.2](https://github.com/drh..."
+    },
     {
       "emulator_id": "eglantine",
       "version": "1.2.1",
@@ -288,18 +300,6 @@
       "version": "1.8.2",
       "date": "2026-11-29T23:25:31Z",
       "message": "- \ud83d\udce6 Nintendo Switch 2 libretro core"
-    },
-    {
-      "emulator_id": "azahar",
-      "version": "2127.1",
-      "date": "2026-11-29T23:25:19Z",
-      "message": "Azahar 2127.1 is a minor release for the 2127 branch which primarily focuses on addressing performan..."
-    },
-    {
-      "emulator_id": "geargrafx",
-      "version": "1.8.10",
-      "date": "2026-11-28T14:39:26Z",
-      "message": "- \ud83d\udd79\ufe0f Nintendo Switch 2 libretro core"
     }
   ],
   "emulators": [
@@ -1163,8 +1163,8 @@
       "name": "Geargrafx",
       "category": "PC Engine / TurboGrafx-16",
       "description": "PC Engine and TurboGrafx-16 emulator with debugging features.",
-      "latest_version": "1.9.0",
-      "release_date": "2026-12-26",
+      "latest_version": "1.9.1",
+      "release_date": "2026-12-29",
       "website": "https://github.com/drhelius/Geargrafx",
       "github": "drhelius/Geargrafx",
       "download_url": "https://github.com/drhelius/Geargrafx/releases",
@@ -1299,8 +1299,8 @@
       "name": "Virtual Jaguar libretro",
       "category": "Atari Jaguar",
       "description": "Atari Jaguar and Jaguar CD emulator core for RetroArch.",
-      "latest_version": "3.16.0",
-      "release_date": "2026-12-17",
+      "latest_version": "3.17.0",
+      "release_date": "2026-12-29",
       "website": "https://github.com/libretro/virtualjaguar-libretro",
       "github": "libretro/virtualjaguar-libretro",
       "download_url": "https://github.com/libretro/virtualjaguar-libretro/releases",
