@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-28T17:34:50Z",
+  "last_checked": "2026-12-29T15:40:07Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -64,10 +64,10 @@
       "latest_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
     },
     "YuutaTsubasa/Free-Riders-Recompiled": {
-      "release_id": 498272644,
-      "latest_version": "v0.10.84",
-      "latest_date": "2026-12-26T10:06:10Z",
-      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.84"
+      "release_id": 502192344,
+      "latest_version": "v0.10.85",
+      "latest_date": "2026-12-29T10:07:56Z",
+      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.85"
     },
     "NoRain211/doaxvb-re": {
       "release_id": 461393663,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:502192344",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "type": "Release",
+      "date": "2026-12-29T10:07:56Z",
+      "version": "v0.10.85",
+      "summary": "Race threads do a little less work. Some of the game's threads often have to wait for each other for a very short moment. They used to go to sleep at once and be woken up again, which costs time. They now wait a few micr…",
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.85"
+    },
     {
       "id": "release:OpenCommunityEdition/OpenCE:499727912",
       "repo": "OpenCommunityEdition/OpenCE",
@@ -978,15 +987,6 @@
       "version": "v0.8.5-beta",
       "summary": "Hell's Gate Recomp — v0.8.5-beta",
       "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.5-beta"
-    },
-    {
-      "id": "commit:gibletto/sfIII3-cps3-decomp:efee6066884db7aec355104e8bcb1ed4984f3df0",
-      "repo": "gibletto/sfIII3-cps3-decomp",
-      "type": "Development update",
-      "date": "2026-10-30T09:51:02Z",
-      "version": "efee606",
-      "summary": "Name struct fields, hardware registers and table types; retire fake-match forms; build with compiler 6c10d2b",
-      "url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/efee6066884db7aec355104e8bcb1ed4984f3df0"
     }
   ]
 }
