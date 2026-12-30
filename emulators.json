@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-29T22:54:38Z",
+  "last_updated": "2026-12-30T23:01:27Z",
   "feed": [
+    {
+      "emulator_id": "shadps4",
+      "version": ".0.22.5",
+      "date": "2026-12-30T23:01:09Z",
+      "message": "shadps4 v0.22.5 - codename Metr1kZone"
+    },
     {
       "emulator_id": "lichii",
       "version": "build-861",
@@ -294,12 +300,6 @@
       "version": "0.0.8-release.2",
       "date": "2026-12-01T07:59:34Z",
       "message": "Automated SharpEmu v0.0.8-release.2 build for commit [e0a1096](https://github.com/sharpemu/sharpemu/..."
-    },
-    {
-      "emulator_id": "rpcs3",
-      "version": "0.0.44",
-      "date": "2026-12-01T07:59:33Z",
-      "message": "Please note that our version increases are landmarks and not stable builds"
     }
   ],
   "emulators": [
@@ -731,8 +731,8 @@
       "name": "shadPS4",
       "category": "PlayStation 4",
       "description": "An early-stage PlayStation 4 emulator making rapid progress.",
-      "latest_version": ".0.22.0",
-      "release_date": "2026-12-23",
+      "latest_version": ".0.22.5",
+      "release_date": "2026-12-30",
       "website": "https://shadps4.net/",
       "github": "shadps4-emu/shadPS4",
       "download_url": "https://github.com/shadps4-emu/shadPS4/releases",
