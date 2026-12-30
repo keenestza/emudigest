@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-29T15:40:07Z",
+  "last_checked": "2026-12-30T14:55:53Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -34,10 +34,10 @@
       "latest_url": "https://github.com/OpenCommunityEdition/OpenCE/releases/tag/build-706"
     },
     "florinp93/hells-gate-recomp": {
-      "release_id": 472219925,
-      "latest_version": "v0.8.8-beta",
-      "latest_date": "2026-12-07T11:47:03Z",
-      "latest_url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.8-beta"
+      "release_id": 503043710,
+      "latest_version": "v0.8.9-beta",
+      "latest_date": "2026-12-29T21:20:29Z",
+      "latest_url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.9-beta"
     },
     "novapowers0/DB-Final-Bout-Recomp": {
       "release_id": 417758359,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:florinp93/hells-gate-recomp:503043710",
+      "repo": "florinp93/hells-gate-recomp",
+      "type": "Release",
+      "date": "2026-12-29T21:20:29Z",
+      "version": "v0.8.9-beta",
+      "summary": "Crash fixes, DLC install fixes and new volume and achievement options.",
+      "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.9-beta"
+    },
     {
       "id": "release:YuutaTsubasa/Free-Riders-Recompiled:502192344",
       "repo": "YuutaTsubasa/Free-Riders-Recompiled",
@@ -978,15 +987,6 @@
       "version": "v1.1",
       "summary": "refactor: v1.1.0 prep work by @Graine25 in https://github.com/goliathret/EdgeOfTimeRecomp/pull/8",
       "url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
-    },
-    {
-      "id": "release:florinp93/hells-gate-recomp:429217466",
-      "repo": "florinp93/hells-gate-recomp",
-      "type": "Release",
-      "date": "2026-10-30T15:54:13Z",
-      "version": "v0.8.5-beta",
-      "summary": "Hell's Gate Recomp — v0.8.5-beta",
-      "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/v0.8.5-beta"
     }
   ]
 }
