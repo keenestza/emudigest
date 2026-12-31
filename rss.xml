@@ -5,6 +5,24 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>eglantine updated to v1.3.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Added cloud saves: shared Switch profiles and personal save backups through a folder synced by</description>
+    <pubDate>2026-12-31T22:54:16Z</pubDate>
+  </item>
+  <item>
+    <title>gearcoleco updated to v1.8.4</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- 💾 Added Phoenix SGM mapper and .sgm files</description>
+    <pubDate>2026-12-31T22:54:11Z</pubDate>
+  </item>
+  <item>
+    <title>geargrafx updated to v1.9.2</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- 🎯 Improved video accuracy, passes all hardware tests in [Turbo Tests 1.1.4](https://github.com/drh...</description>
+    <pubDate>2026-12-31T22:54:10Z</pubDate>
+  </item>
+  <item>
     <title>shadps4 updated to v.0.22.5</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>shadps4 v0.22.5 - codename Metr1kZone</description>
@@ -165,24 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Metroid Prime 4: Beyond (Nintendo Switch 2 Edition) no longer skips the shader that draws the Scan...</description>
     <pubDate>2026-12-17T03:43:09Z</pubDate>
-  </item>
-  <item>
-    <title>ppsspp updated to v2.0.1</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/...</description>
-    <pubDate>2026-12-17T03:42:56Z</pubDate>
-  </item>
-  <item>
-    <title>xemu updated to v0.8.141</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>3194 - nv2a/vk: Copy shader constants in one memcpy (@ehw)</description>
-    <pubDate>2026-12-16T08:12:00Z</pubDate>
-  </item>
-  <item>
-    <title>azahar updated to v2127.1.1</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Azahar 2127.1.1 is an unscheduled fix release for the 2127 branch. It addresses an issue with the Di...</description>
-    <pubDate>2026-12-14T02:46:08Z</pubDate>
   </item>
 </channel>
 </rss>
