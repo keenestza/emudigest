@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-30T14:55:53Z",
+  "last_checked": "2026-12-31T15:08:26Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -16,10 +16,10 @@
       "latest_url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/d440837003292a6521f85f0c57752c7b5f30255b"
     },
     "GiZcesi/OpenTricky": {
-      "release_id": 497812964,
-      "latest_version": "v0.1.13",
-      "latest_date": "2026-12-25T23:07:13Z",
-      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.1.13"
+      "release_id": 504283860,
+      "latest_version": "v0.2.0",
+      "latest_date": "2026-12-30T17:30:59Z",
+      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.0"
     },
     "goliathret/EdgeOfTimeRecomp": {
       "release_id": 429400128,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:GiZcesi/OpenTricky:504283860",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2026-12-30T17:30:59Z",
+      "version": "v0.2.0",
+      "summary": "Fifteenth public release of OpenTricky. This version is needed to play online: 0.1.13 can no longer join. The first SSX is now in the game, with your own PlayStation 2 disc of it, and six of its tracks can be raced onlin…",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.0"
+    },
     {
       "id": "release:florinp93/hells-gate-recomp:503043710",
       "repo": "florinp93/hells-gate-recomp",
@@ -978,15 +987,6 @@
       "version": "texture-studio-v1.0.0",
       "summary": "First release of Texture Studio, the texture modding tool for Hell's Gate.",
       "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/texture-studio-v1.0.0"
-    },
-    {
-      "id": "release:goliathret/EdgeOfTimeRecomp:429400128",
-      "repo": "goliathret/EdgeOfTimeRecomp",
-      "type": "Release",
-      "date": "2026-10-30T19:18:20Z",
-      "version": "v1.1",
-      "summary": "refactor: v1.1.0 prep work by @Graine25 in https://github.com/goliathret/EdgeOfTimeRecomp/pull/8",
-      "url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1"
     }
   ]
 }
