@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-31T15:08:26Z",
+  "last_checked": "2027-01-01T15:39:51Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -64,10 +64,10 @@
       "latest_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
     },
     "YuutaTsubasa/Free-Riders-Recompiled": {
-      "release_id": 502192344,
-      "latest_version": "v0.10.85",
-      "latest_date": "2026-12-29T10:07:56Z",
-      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.85"
+      "release_id": 505872582,
+      "latest_version": "v0.10.86",
+      "latest_date": "2026-12-31T21:55:54Z",
+      "latest_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.86"
     },
     "NoRain211/doaxvb-re": {
       "release_id": 461393663,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:505872582",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "type": "Release",
+      "date": "2026-12-31T21:55:54Z",
+      "version": "v0.10.86",
+      "summary": "Races load when a CPU tuning tool is running. On some Windows PCs the game stopped while a race was loading, with the message \"SetThreadIdealProcessorEx failed with Windows error 31\". The game tells Windows which process…",
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.86"
+    },
     {
       "id": "release:GiZcesi/OpenTricky:504283860",
       "repo": "GiZcesi/OpenTricky",
@@ -978,15 +987,6 @@
       "version": "v0.10.39",
       "summary": "No more crash after winning certain races (#317). On the Xbox 360, some wins also earned an Avatar award: a clothing item for your Xbox avatar. In 0.10.38 the game stopped as soon as it tried to hand one out, for example…",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.39"
-    },
-    {
-      "id": "release:florinp93/hells-gate-recomp:429478511",
-      "repo": "florinp93/hells-gate-recomp",
-      "type": "Release",
-      "date": "2026-10-30T20:51:18Z",
-      "version": "texture-studio-v1.0.0",
-      "summary": "First release of Texture Studio, the texture modding tool for Hell's Gate.",
-      "url": "https://github.com/florinp93/hells-gate-recomp/releases/tag/texture-studio-v1.0.0"
     }
   ]
 }
