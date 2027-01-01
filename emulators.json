@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-31T22:54:18Z",
+  "last_updated": "2027-01-01T14:03:19Z",
   "feed": [
+    {
+      "emulator_id": "casso",
+      "version": "1.36.0",
+      "date": "2027-01-01T14:03:10Z",
+      "message": "- Casso-1.36.0.msixbundle: start here. It works on Intel, AMD, and ARM PCs. Open it to install. Wind..."
+    },
+    {
+      "emulator_id": "dosbox-x",
+      "version": "dosbox-x-v2027.01.01-ai",
+      "date": "2027-01-01T14:03:09Z",
+      "message": "NOTICE: The changelog is too long to fit here, see the CHANGELOG file in the repository"
+    },
     {
       "emulator_id": "eglantine",
       "version": "1.3.0",
@@ -288,18 +300,6 @@
       "version": "KytyPS5-2026-12-04-d3e3251",
       "date": "2026-12-04T09:20:31Z",
       "message": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-30-86a5da1...KytyPS5-2026..."
-    },
-    {
-      "emulator_id": "eglantine",
-      "version": "daily-20261202",
-      "date": "2026-12-03T13:59:34Z",
-      "message": "Automatic daily build of nx2-experimental at 5ee1d0c."
-    },
-    {
-      "emulator_id": "lichii",
-      "version": "build-457",
-      "date": "2026-12-02T09:36:58Z",
-      "message": "![Lichii build 457](https://api-nightly.capy.ai/pr-assets/BfYjBZ0F8UKD6MlTu7bsTbZPIYHgTP5OMwyI7IpZvL..."
     }
   ],
   "emulators": [
@@ -1232,8 +1232,8 @@
       "name": "DOSBox-X",
       "category": "PC / DOS",
       "description": "DOSBox fork aimed at accurate emulation of the PC hardware and Windows 9x.",
-      "latest_version": "dosbox-x-v2026.12.01",
-      "release_date": "2026-12-01",
+      "latest_version": "dosbox-x-v2027.01.01-ai",
+      "release_date": "2027-01-01",
       "website": "https://dosbox-x.com/",
       "github": "joncampbell123/dosbox-x",
       "download_url": "https://github.com/joncampbell123/dosbox-x/releases",
@@ -1266,8 +1266,8 @@
       "name": "Casso",
       "category": "Apple II",
       "description": "Apple II family emulator with a built-in assembler and disk manager.",
-      "latest_version": "1.35.1",
-      "release_date": "2026-12-26",
+      "latest_version": "1.36.0",
+      "release_date": "2027-01-01",
       "website": "https://github.com/relmer/Casso",
       "github": "relmer/Casso",
       "download_url": "https://github.com/relmer/Casso/releases",

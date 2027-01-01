@@ -5,6 +5,18 @@
   <link>https://keenestza.github.io/emudigest/</link>
   <description>The latest emulator releases</description>
   <item>
+    <title>casso updated to v1.36.0</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>- Casso-1.36.0.msixbundle: start here. It works on Intel, AMD, and ARM PCs. Open it to install. Wind...</description>
+    <pubDate>2027-01-01T14:03:10Z</pubDate>
+  </item>
+  <item>
+    <title>dosbox-x updated to vdosbox-x-v2027.01.01-ai</title>
+    <link>https://keenestza.github.io/emudigest/</link>
+    <description>NOTICE: The changelog is too long to fit here, see the CHANGELOG file in the repository</description>
+    <pubDate>2027-01-01T14:03:09Z</pubDate>
+  </item>
+  <item>
     <title>eglantine updated to v1.3.0</title>
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Added cloud saves: shared Switch profiles and personal save backups through a folder synced by</description>
@@ -171,18 +183,6 @@
     <link>https://keenestza.github.io/emudigest/</link>
     <description>- Casso-1.34.2.msixbundle: start here. It works on Intel, AMD, and ARM PCs. Open it to install. Wind...</description>
     <pubDate>2026-12-18T11:41:51Z</pubDate>
-  </item>
-  <item>
-    <title>virtualjaguar-libretro updated to v3.16.0</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>Virtual Jaguar v3.16.0</description>
-    <pubDate>2026-12-17T11:59:38Z</pubDate>
-  </item>
-  <item>
-    <title>lichii updated to vbuild-715</title>
-    <link>https://keenestza.github.io/emudigest/</link>
-    <description>- Metroid Prime 4: Beyond (Nintendo Switch 2 Edition) no longer skips the shader that draws the Scan...</description>
-    <pubDate>2026-12-17T03:43:09Z</pubDate>
   </item>
 </channel>
 </rss>
