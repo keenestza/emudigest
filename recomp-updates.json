@@ -1,5 +1,5 @@
 {
-  "last_checked": "2027-01-01T15:39:51Z",
+  "last_checked": "2027-01-02T14:18:25Z",
   "checked_projects": 13,
   "total_projects": 13,
   "state": {
@@ -16,10 +16,10 @@
       "latest_url": "https://github.com/gibletto/sfIII3-cps3-decomp/commit/d440837003292a6521f85f0c57752c7b5f30255b"
     },
     "GiZcesi/OpenTricky": {
-      "release_id": 504283860,
-      "latest_version": "v0.2.0",
-      "latest_date": "2026-12-30T17:30:59Z",
-      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.0"
+      "release_id": 507006067,
+      "latest_version": "v0.2.1",
+      "latest_date": "2027-01-01T23:08:35Z",
+      "latest_url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.1"
     },
     "goliathret/EdgeOfTimeRecomp": {
       "release_id": 429400128,
@@ -88,6 +88,15 @@
     }
   },
   "updates": [
+    {
+      "id": "release:GiZcesi/OpenTricky:507006067",
+      "repo": "GiZcesi/OpenTricky",
+      "type": "Release",
+      "date": "2027-01-01T23:08:35Z",
+      "version": "v0.2.1",
+      "summary": "Sixteenth public release of OpenTricky. This version is needed to play online: 0.2.0 can no longer join. Two places threw you down for no reason, in Mesablanca and in Merqury City Meltdown. They no longer do. Online, a r…",
+      "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.1"
+    },
     {
       "id": "release:YuutaTsubasa/Free-Riders-Recompiled:505872582",
       "repo": "YuutaTsubasa/Free-Riders-Recompiled",
@@ -978,15 +987,6 @@
       "version": "v0.10.40",
       "summary": "Kinect v2 on a Mac (#305, first version). The Mac app can now read a Kinect for Xbox One (Kinect v2) as well as a Kinect for Xbox 360: choose Camera › Kinect v2 in the launcher. It needs the Kinect v2's USB adapter and a…",
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.40"
-    },
-    {
-      "id": "release:YuutaTsubasa/Free-Riders-Recompiled:429518572",
-      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-      "type": "Release",
-      "date": "2026-10-30T21:46:39Z",
-      "version": "v0.10.39",
-      "summary": "No more crash after winning certain races (#317). On the Xbox 360, some wins also earned an Avatar award: a clothing item for your Xbox avatar. In 0.10.38 the game stopped as soon as it tried to hand one out, for example…",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.39"
     }
   ]
 }
